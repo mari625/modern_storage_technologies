@@ -1,0 +1,1 @@
+select city_key, city_name from {{ source('raw', 'cities') }}

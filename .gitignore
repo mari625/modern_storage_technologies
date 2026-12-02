@@ -1,1 +1,5 @@
-dwh_course/hw_2/data
+dwh_course/hw_2/data/raw/customers.csv
+dwh_course/hw_2/data/raw/employees.csv
+dwh_course/hw_2/data/raw/products.csv
+dwh_course/hw_2/data/raw/sales.csv
+dwh_course/hw_2/data/source/sales.csv

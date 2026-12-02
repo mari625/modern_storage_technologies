@@ -1,0 +1,29 @@
+dataset:
+  name: "Synthetic Blobs"
+  source: "Generated via sklearn.datasets.make_blobs"
+  license: "N/A (Synthetic)"
+  object_description: "Spatial points in a 10-dimensional space."
+  features: 
+    - feature_0
+    - feature_1
+    - feature_2
+    - feature_3
+    - feature_4
+    - feature_5
+    - feature_6
+    - feature_7
+    - feature_8
+    - feature_9
+  total_rows: 1100000
+
+preprocessing:
+  missing_values: "Rows with NaN/Nulls dropped."
+  infinite_values: "N/A for synthetic data."
+  outliers: "Clipped at 1st and 99th percentiles."
+  scaling: "StandardScaler (withMean=True, withStd=True) fit on the working 1M dataset."
+
+control_set:
+  size: 10000
+  generation_command: "python src/generate_data.py"
+  preparation_command: "python src/prepare_data.py"
+  checksum_command: "md5sum data/control_set.parquet"

@@ -1,0 +1,27 @@
+name: hse-dwh-hw5
+
+services:
+  spark-notebook:
+    image: jupyter/pyspark-notebook:spark-3.5.0
+    container_name: hse-dwh-hw5-spark
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+      - GRANT_SUDO=yes
+      - CHOWN_HOME=yes
+      - CHOWN_HOME_OPTS='-R'
+    ports:
+      - "127.0.0.1:8888:8888"   # Jupyter Lab
+      - "127.0.0.1:4040:4040"   # Spark Web UI
+    volumes:
+      - .:/home/jovyan/work
+    networks: [hw_5_net]
+    user: root
+    deploy:
+      resources:
+        limits: 
+          cpus: "4" 
+          memory: 10G
+
+networks:
+  hw_5_net:
+    name: hse-dwh-hw_5-net

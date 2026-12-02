@@ -1,0 +1,26 @@
+Sort  (cost=51500.72..51500.77 rows=21 width=137) (actual time=1331.961..1331.966 rows=21 loops=1)
+  Sort Key: (to_char((s.sales_date)::timestamp with time zone, 'YYYY-MM-DD'::text)), p.class
+  Sort Method: quicksort  Memory: 26kB
+  Buffers: shared hit=3153, temp read=1591 written=1597
+  ->  GroupAggregate  (cost=46249.57..51500.26 rows=21 width=137) (actual time=1050.194..1331.892 rows=21 loops=1)
+        Group Key: s.sales_date, p.class
+        Buffers: shared hit=3150, temp read=1591 written=1597
+        ->  Sort  (cost=46249.57..46999.57 rows=300000 width=27) (actual time=1037.666..1190.037 rows=300000 loops=1)
+              Sort Key: s.sales_date, p.class, s.sales_id
+              Sort Method: external merge  Disk: 12728kB
+              Buffers: shared hit=3150, temp read=1591 written=1597
+              ->  Hash Join  (cost=18.17..11779.17 rows=300000 width=27) (actual time=0.176..234.782 rows=300000 loops=1)
+                    Hash Cond: (s.product_key = p.product_key)
+                    Buffers: shared hit=3144
+                    ->  Seq Scan on fact_sale s  (cost=0.00..7636.00 rows=300000 width=30) (actual time=0.012..88.179 rows=300000 loops=1)
+                          Filter: ((sales_date >= '2018-03-01'::date) AND (sales_date < '2018-03-08'::date))
+                          Buffers: shared hit=3136
+                    ->  Hash  (cost=12.52..12.52 rows=452 width=13) (actual time=0.149..0.150 rows=452 loops=1)
+                          Buckets: 1024  Batches: 1  Memory Usage: 30kB
+                          Buffers: shared hit=8
+                          ->  Seq Scan on dim_product p  (cost=0.00..12.52 rows=452 width=13) (actual time=0.004..0.067 rows=452 loops=1)
+                                Buffers: shared hit=8
+Planning:
+  Buffers: shared hit=189
+Planning Time: 0.790 ms
+Execution Time: 1334.350 ms

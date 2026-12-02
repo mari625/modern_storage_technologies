@@ -1,0 +1,12 @@
+grocery_project:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      user: hse2026
+      password: hse2026
+      port: 5432
+      dbname: dwh
+      schema: dbt_dev
+      threads: 4

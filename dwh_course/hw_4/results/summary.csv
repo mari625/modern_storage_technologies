@@ -1,0 +1,7 @@
+profile,system,n,median_ms,min_ms,max_ms
+q1,pg,5,0.31,0.295,0.468
+q1,sales_a,5,13,11,17
+q1,sales_b,5,8,7,9
+q2,pg,5,1152.44,1002.9,1668.99
+q2,sales_a,5,67,54,99
+q2,sales_b,5,62,54,82

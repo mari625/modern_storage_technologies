@@ -1,0 +1,2 @@
+SalesID,CustomerID,ProductID,SalesPersonID,SalesDate,Quantity,Discount,TotalPrice
+911287,62583,266,23,2018-03-02 08:10:45.530,11,0.0,0.0

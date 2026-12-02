@@ -1,0 +1,2 @@
+source_system,SalesID,CustomerID,ProductID,SalesPersonID,SalesDate,Quantity,Discount
+source_b,911287,1,1,1,2018-03-02,5,0.0

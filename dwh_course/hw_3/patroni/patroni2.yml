@@ -1,0 +1,47 @@
+scope: hse-pg
+namespace: /service/
+name: patroni2
+
+restapi:
+  listen: 0.0.0.0:8008
+  connect_address: patroni2:8008
+
+etcd3:
+  hosts: etcd:2379
+
+bootstrap:
+  dcs:
+    ttl: 20
+    loop_wait: 3
+    retry_timeout: 5
+    synchronous_mode: false
+    postgresql:
+      use_pg_rewind: true
+      parameters:
+        max_connections: 40
+        shared_buffers: 64MB
+        wal_log_hints: 'on'
+        timezone: UTC
+  initdb:
+    - encoding: UTF8
+    - data-checksums
+  pg_hba:
+    - local all all trust
+    - host all all 0.0.0.0/0 scram-sha-256
+    - host replication replicator 0.0.0.0/0 scram-sha-256
+
+postgresql:
+  listen: 0.0.0.0:5432
+  connect_address: patroni2:5432
+  data_dir: /var/lib/postgresql/data/patroni
+  bin_dir: /usr/lib/postgresql/16/bin
+  authentication:
+    superuser:
+      username: postgres
+      password: hse_local_pg
+    replication:
+      username: replicator
+      password: hse_local_repl
+
+tags:
+  failover_priority: 1

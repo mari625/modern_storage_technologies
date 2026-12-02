@@ -1,0 +1,76 @@
+name: hse-dwh-lt
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: dwh
+      POSTGRES_USER: hse2026
+      POSTGRES_PASSWORD: hse2026
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-scripts:/docker-entrypoint-initdb.d:ro
+      - ./sql_checks_dbt:/sql_checks_dbt:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hse2026 -d dwh"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  airflow:
+    build: ./airflow
+    user: root
+    environment:
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
+      AIRFLOW__API__AUTH_BACKENDS: airflow.api.auth.backend.basic_auth,airflow.api.auth.backend.session
+      AIRFLOW__WEBSERVER__SECRET_KEY: local-teaching-only
+      AIRFLOW__WEBSERVER__WORKERS: "2"
+      AIRFLOW__SCHEDULER__DAG_DIR_LIST_INTERVAL: "15"
+      AIRFLOW__SCHEDULER__MIN_FILE_PROCESS_INTERVAL: "10"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/state/airflow.db
+      AIRFLOW__LOGGING__BASE_LOG_FOLDER: /opt/airflow/state/logs
+      AIRFLOW_CONN_POSTGRES_DWH: postgresql://hse2026:hse2026@postgres:5432/dwh
+      DBT_LOG_PATH: /tmp/dbt_logs
+      DBT_TARGET_PATH: /tmp/dbt_target
+      DBT_PACKAGE_PATH: /tmp/dbt_packages
+      PGHOST: postgres
+      PGPORT: 5432
+      PGDATABASE: dwh
+      PGUSER: hse2026
+      PGPASSWORD: hse2026
+      DBT_DIR: /opt/airflow/dbt
+      DBT_BIN: dbt
+    volumes:
+      - ./dags:/opt/airflow/dags:ro
+      - ./scripts:/opt/airflow/scripts:ro
+      - ./data/raw:/opt/airflow/data/raw:ro
+      - ./dbt:/opt/airflow/dbt:ro
+      - ./dbt/profiles.yml:/home/airflow/.dbt/profiles.yml:ro
+      - ./fixtures:/opt/airflow/fixtures:ro
+      - airflow_state:/opt/airflow/state
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command:
+      - bash
+      - -ec
+      - |
+        mkdir -p /opt/airflow/state/logs
+        chown -R airflow:root /opt/airflow/state
+        chmod -R 755 /opt/airflow/state
+        exec setpriv --reuid=airflow --regid=root --init-groups bash -c "
+          airflow db migrate
+          airflow users create --username admin --firstname Admin --lastname Admin --role Admin --email admin@example.com --password admin || true
+          airflow scheduler &
+          exec airflow webserver
+        "
+
+volumes:
+  postgres_data:
+  airflow_state:

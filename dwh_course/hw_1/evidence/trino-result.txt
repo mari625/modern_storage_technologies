@@ -1,0 +1,14 @@
+"jmx"
+"lakehouse"
+"memory"
+"system"
+"tpcds"
+"tpch"
+"wikipedia_pageviews_2020"
+"118993","40668.966284"
+DROP TABLE
+CREATE TABLE
+INSERT: 28 rows
+"28","2020-01-01","2020-04-07","4"
+"Выходные","208","60427.206731"
+"Будни","613","55802.029364"

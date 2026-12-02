@@ -1,0 +1,297 @@
+Загружаем /data/pageviews_2020_120days_from_1st_jan.csv (4.4 МиБ) -> s3://raw/korneva/wikipedia_pageviews_2020/source.csv ...
+
+Объекты в бакете raw:
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200101.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200102.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200103.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200104.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200105.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200106.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200107.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200108.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200109.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200110.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200111.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200112.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200113.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200114.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200115.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200116.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200117.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200118.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200119.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200120.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200121.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200123.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200124.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200125.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200126.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200127.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200128.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200129.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200130.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200131.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200201.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200202.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200203.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200204.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200205.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200206.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200208.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200209.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200210.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200211.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200212.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200213.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200214.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200215.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200216.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200217.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200218.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200219.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200220.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200221.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200222.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200223.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200224.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200225.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200226.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200227.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200228.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200229.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200301.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200302.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200303.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200304.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200305.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200306.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200307.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200308.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200309.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200310.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200311.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200312.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200313.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200314.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200315.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200316.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200317.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200318.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200319.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200321.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200322.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200323.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200324.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200325.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200326.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200327.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200328.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200329.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200330.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200331.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200401.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200402.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200403.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200404.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200405.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200406.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200407.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200408.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200409.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200410.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200411.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200412.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200415.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200416.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200417.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200418.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200419.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200420.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200421.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200422.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200423.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200424.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200425.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200426.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200427.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18/pageviews_20200428.json  0.1 МиБ
+  s3://raw/korneva/wikipedia_pageviews_2020/source.csv  4.4 МиБ
+26/11/07 11:58:30 INFO ShutdownHookManager: Shutdown hook called
+26/11/07 11:58:30 INFO ShutdownHookManager: Deleting directory /tmp/spark-7e0a3566-c8a0-4663-8dbf-5b929d87d282
+
+
+26/11/07 11:59:05 INFO SparkContext: Running Spark version 3.5.9
+26/11/07 11:59:05 INFO SparkContext: OS info Linux, 7.0.0-34-generic, amd64
+26/11/07 11:59:05 INFO SparkContext: Java version 17.0.21
+26/11/07 11:59:05 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/07 11:59:05 INFO ResourceUtils: ==============================================================
+26/11/07 11:59:05 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/07 11:59:05 INFO ResourceUtils: ==============================================================
+26/11/07 11:59:05 INFO SparkContext: Submitted application: wikimedia-pageviews-pipeline
+26/11/07 11:59:05 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/07 11:59:05 INFO ResourceProfile: Limiting resource is cpu
+26/11/07 11:59:05 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/07 11:59:06 INFO SecurityManager: Changing view acls to: root
+26/11/07 11:59:06 INFO SecurityManager: Changing modify acls to: root
+26/11/07 11:59:06 INFO SecurityManager: Changing view acls groups to: 
+26/11/07 11:59:06 INFO SecurityManager: Changing modify acls groups to: 
+26/11/07 11:59:06 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/07 11:59:06 INFO Utils: Successfully started service 'sparkDriver' on port 42933.
+26/11/07 11:59:06 INFO SparkEnv: Registering MapOutputTracker
+26/11/07 11:59:06 INFO SparkEnv: Registering BlockManagerMaster
+26/11/07 11:59:07 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/07 11:59:07 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/07 11:59:07 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/07 11:59:07 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-05ed7ede-29a2-4837-b75e-8d3076e61f94
+26/11/07 11:59:07 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/11/07 11:59:07 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/07 11:59:07 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/07 11:59:07 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/07 11:59:08 INFO Executor: Starting executor ID driver on host 1f57274c1b3b
+26/11/07 11:59:08 INFO Executor: OS info Linux, 7.0.0-34-generic, amd64
+26/11/07 11:59:08 INFO Executor: Java version 17.0.21
+26/11/07 11:59:08 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/07 11:59:08 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@3f5886a for default.
+26/11/07 11:59:08 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 41917.
+26/11/07 11:59:08 INFO NettyBlockTransferService: Server created on 1f57274c1b3b:41917
+26/11/07 11:59:08 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/07 11:59:08 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 1f57274c1b3b, 41917, None)
+26/11/07 11:59:08 INFO BlockManagerMasterEndpoint: Registering block manager 1f57274c1b3b:41917 with 1048.8 MiB RAM, BlockManagerId(driver, 1f57274c1b3b, 41917, None)
+26/11/07 11:59:08 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 1f57274c1b3b, 41917, None)
+26/11/07 11:59:08 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 1f57274c1b3b, 41917, None)
+== Чтение raw CSV с явной схемой ==
+26/11/07 11:59:11 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+root
+ |-- date: date (nullable = true)
+ |-- article: string (nullable = true)
+ |-- views: long (nullable = true)
+ |-- rank: integer (nullable = true)
+
+
+== DQ-проверки ==
+DQ: всего строк = 118,993
+ключевые столбцы на месте: ['article', 'date', 'views']
+нераспарсенных дат = 0
+строк с views < 0 = 0
+NULL в ключевом поле 'article' = 0 (0.0000%)
+
+== Разделение на accepted / rejected ==
+raw = 118,993; accepted = 118,993; rejected = 0
+DQ OK: raw = accepted + rejected
+Отклонённых строк нет — reject-путь пропущен (нулевой результат воспроизводим)
+
+== Parquet: snappy, партиции по date ==
+Строки accepted = Parquet: 118,993
+Parquet для SQL -> s3a://datalake/warehouse/pageviews_parquet
+
+Размер raw CSV:        4.44 МиБ
+Размер accepted:       2.76 МиБ
+Размер Parquet для SQL:0.88 МиБ
+Отношение CSV/Parquet: 5.04
+
+== Один запрос: COVID-статьи, avg и sum просмотров по дням ==
+По 3 замера каждого формата; первый — отдельно. Это не холодный старт: проверки и запись уже читали данные.
+CSV, первый замер: 1.170 с; строк в результате: 1
+PARQUET, первый замер: 4.040 с; строк в результате: 1
+PARQUET, повтор 2: 5.050 с; строк в результате: 1
+CSV, повтор 2: 0.501 с; строк в результате: 1
+CSV, повтор 3: 0.965 с; строк в результате: 1
+PARQUET, повтор 3: 6.870 с; строк в результате: 1
+Результаты CSV = Parquet во всех замерах.
+Время зависит от кэшей, прогрева, файлов и среды; преимущество формата по скорости не гарантируется.
+
+
+26/11/07 12:03:48 INFO SparkContext: Running Spark version 3.5.9
+26/11/07 12:03:48 INFO SparkContext: OS info Linux, 7.0.0-34-generic, amd64
+26/11/07 12:03:48 INFO SparkContext: Java version 17.0.21
+26/11/07 12:03:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/07 12:03:49 INFO ResourceUtils: ==============================================================
+26/11/07 12:03:49 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/07 12:03:49 INFO ResourceUtils: ==============================================================
+26/11/07 12:03:49 INFO SparkContext: Submitted application: iceberg-pageviews
+26/11/07 12:03:49 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/07 12:03:49 INFO ResourceProfile: Limiting resource is cpu
+26/11/07 12:03:49 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/07 12:03:49 INFO SecurityManager: Changing view acls to: root
+26/11/07 12:03:49 INFO SecurityManager: Changing modify acls to: root
+26/11/07 12:03:49 INFO SecurityManager: Changing view acls groups to: 
+26/11/07 12:03:49 INFO SecurityManager: Changing modify acls groups to: 
+26/11/07 12:03:49 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/07 12:03:50 INFO Utils: Successfully started service 'sparkDriver' on port 35853.
+26/11/07 12:03:50 INFO SparkEnv: Registering MapOutputTracker
+26/11/07 12:03:51 INFO SparkEnv: Registering BlockManagerMaster
+26/11/07 12:03:51 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/07 12:03:51 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/07 12:03:51 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/07 12:03:51 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-1ce821d9-6a73-4a10-bc9b-460b3672b4f8
+26/11/07 12:03:51 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/11/07 12:03:51 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/07 12:03:52 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/07 12:03:52 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/07 12:03:52 INFO Executor: Starting executor ID driver on host 1f57274c1b3b
+26/11/07 12:03:52 INFO Executor: OS info Linux, 7.0.0-34-generic, amd64
+26/11/07 12:03:52 INFO Executor: Java version 17.0.21
+26/11/07 12:03:52 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/07 12:03:52 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@7f86f73c for default.
+26/11/07 12:03:52 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 35487.
+26/11/07 12:03:52 INFO NettyBlockTransferService: Server created on 1f57274c1b3b:35487
+26/11/07 12:03:52 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/07 12:03:52 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 1f57274c1b3b, 35487, None)
+26/11/07 12:03:52 INFO BlockManagerMasterEndpoint: Registering block manager 1f57274c1b3b:35487 with 1048.8 MiB RAM, BlockManagerId(driver, 1f57274c1b3b, 35487, None)
+26/11/07 12:03:53 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 1f57274c1b3b, 35487, None)
+26/11/07 12:03:53 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 1f57274c1b3b, 35487, None)
+== Проверяем две непересекающиеся порции до записи ==
+26/11/07 12:03:57 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+Проверки до записи: {'rows': 118993, 'unique_keys': 118993, 'first_batch': 58997, 'second_batch': 59996, 'bad_dates': 0, 'negative_views': 0}
+Всего строк:        118,993
+Уникальных ключей:  118,993 (date, article)
+Порция 1 (< 2020-03-01):  58,997
+Порция 2 (>= 2020-03-01): 59,996
+Сумма порций = total: True
+Пересечение порций:   0
+26/11/07 12:04:14 WARN JdbcCatalog: JDBC catalog is initialized without view support. To auto-migrate the database's schema and enable view support, set jdbc.schema-version=V1
+
+== Запись 1: CTAS первой порции, date < 2020-03-01 ==
+После записи 1: 58,997 строк; новые snapshots: [1048616864853058905]
+
+== Запись 2: INSERT второй порции, date >= 2020-03-01 ==
+После записи 2: 118,993 строк; новые snapshots: [3840925833965445935]
+Проверка: все строки Parquet сохранены в Iceberg без дублей ключа (date, article).
+
+== snapshots (после двух записей) ==
+-- Spark: SELECT * FROM lakehouse.korneva.wikipedia_pageviews_2020.snapshots
+-- Trino: SELECT * FROM lakehouse.korneva."wikipedia_pageviews_2020$snapshots"
++-------------------+-----------------------+---------+-------------+
+|snapshot_id        |committed_at           |operation|total_records|
++-------------------+-----------------------+---------+-------------+
+|1048616864853058905|2026-11-07 12:04:22.848|overwrite|58997        |
+|3840925833965445935|2026-11-07 12:04:25.292|append   |118993       |
++-------------------+-----------------------+---------+-------------+
+
+
+== Тот же аналитический вопрос: pageviews за январь–апрель 2020 ==
+SELECT count(*)   AS pageviews,
+       avg(views) AS mean_views
+FROM lakehouse.korneva.wikipedia_pageviews_2020
+WHERE date >= DATE '2020-01-01'
+  AND date <  DATE '2020-05-01'
++---------+-----------------+
+|pageviews|mean_views       |
++---------+-----------------+
+|118993   |40668.96628373097|
++---------+-----------------+
+
+Вторая порция не меняет результат за январь–апрель, но увеличивает общее число строк.
+
+== Схема из метаданных Iceberg ==
++--------------+------------+-------+
+|col_name      |data_type   |comment|
++--------------+------------+-------+
+|date          |date        |NULL   |
+|article       |string      |NULL   |
+|views         |bigint      |NULL   |
+|rank          |int         |NULL   |
+|              |            |       |
+|# Partitioning|            |       |
+|Part 0        |months(date)|       |
++--------------+------------+-------+

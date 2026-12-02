@@ -1,0 +1,475 @@
+Вывод листинга с размером CSV-файла:
+s3://raw/korneva/wikipedia_pageviews_2020/source.csv  4.4 МиБ
+
+Python-скрипт для получения и сохранения JSON-данных:
+
+import requests
+import time
+import boto3
+from datetime import datetime, timedelta
+
+S3_ENDPOINT = "http://minio:9000"
+S3_ACCESS_KEY = "admin"
+S3_SECRET_KEY = "hse2026minio"
+BUCKET = "raw"
+PREFIX = "korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18"
+
+headers = {
+    "User-Agent": "hw_1 project (mmkorneva_1@edu.hse.ru)"
+}
+
+s3 = boto3.client(
+    's3',
+    endpoint_url=S3_ENDPOINT,
+    aws_access_key_id=S3_ACCESS_KEY,
+    aws_secret_access_key=S3_SECRET_KEY,
+    region_name='us-east-1'
+)
+
+start_date = datetime(2020, 1, 1)
+
+for i in range(120):
+    current = start_date + timedelta(days=i)
+    year = current.strftime("%Y")
+    month = current.strftime("%m")
+    day = current.strftime("%d")
+    date_str = current.strftime("%Y%m%d")
+    
+    url = f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{year}/{month}/{day}"
+    
+    try:
+        response = requests.get(url, headers=headers, timeout=10)
+        if response.status_code == 200:
+            filename = f"pageviews_{date_str}.json"
+            key = f"{PREFIX}/{filename}"
+            
+            # save to s3
+            s3.put_object(Bucket=BUCKET, Key=key, Body=response.text)
+            print(f"{current.strftime('%Y-%m-%d')}: Saved {filename} (HTTP 200)")
+        else:
+            print(f"{current.strftime('%Y-%m-%d')}: HTTP {response.status_code}")
+    except Exception as e:
+        print(f"{current.strftime('%Y-%m-%d')}: Error - {e}")
+    
+    time.sleep(0.5)
+
+print("Done.")
+
+
+Python-скрипт для преобразования данных в формат CSV:
+
+"""prepare_csv.py — чтение JSON из S3 и сборка табличного CSV."""
+import json
+import boto3
+import pandas as pd
+import io
+from datetime import datetime, timedelta
+
+S3_ENDPOINT = "http://minio:9000"
+S3_ACCESS_KEY = "admin"
+S3_SECRET_KEY = "hse2026minio"
+BUCKET = "raw"
+PREFIX = "korneva/wikipedia_pageviews_2020/ingestion_date=2026-09-18"
+OUTPUT_CSV = "pageviews_2020_120days.csv"
+
+s3 = boto3.client(
+    's3',
+    endpoint_url=S3_ENDPOINT,
+    aws_access_key_id=S3_ACCESS_KEY,
+    aws_secret_access_key=S3_SECRET_KEY,
+    region_name='us-east-1'
+)
+
+response = s3.list_objects_v2(Bucket=BUCKET, Prefix=PREFIX)
+files = [obj['Key'] for obj in response.get('Contents', []) if obj['Key'].endswith('.json')]
+
+all_days = []
+for key in sorted(files):
+    obj = s3.get_object(Bucket=BUCKET, Key=key)
+    data = json.loads(obj['Body'].read().decode('utf-8'))
+    
+    filename = key.split('/')[-1]
+    date_str = filename.replace("pageviews_", "").replace(".json", "")
+    formatted_date = f"{date_str[:4]}-{date_str[4:6]}-{date_str[6:8]}"
+    
+    articles = data['items'][0]['articles']
+    for rank, art in enumerate(articles, 1):
+        all_days.append({
+            'date': formatted_date,
+            'article': art['article'],
+            'views': art['views'],
+            'rank': art.get('rank', rank)
+        })
+    print(f"{formatted_date}: processed {len(articles)} rows")
+
+df = pd.DataFrame(all_days)
+df.to_csv(OUTPUT_CSV, index=False)
+print(f"\nTotal rows: {len(df)}")
+print(f"Saved to {OUTPUT_CSV}")
+
+
+Python-скрипт для загрузки  CSV в S3:
+
+"""Шаг 1. Загрузка CSV-файла в объектное хранилище S3 (MinIO).
+
+Запуск (внутри контейнера spark):
+    docker compose exec spark spark-submit /scripts/01_upload_csv.py /data/events_demo.csv
+
+Скрипт загружает локальный CSV в бакет raw по ключу events/2026/events.csv
+и выводит список объектов с размерами.
+"""
+
+import os
+import sys
+
+import boto3
+
+ENDPOINT = "http://minio:9000"
+ACCESS_KEY = "admin"
+SECRET_KEY = "hse2026minio"
+BUCKET = "raw"
+S3_KEY = "korneva/wikipedia_pageviews_2020/source.csv"
+
+
+def main():
+    local_path = sys.argv[1] if len(sys.argv) > 1 else "/data/pageviews_2020_120days_from_1st_jan.csv"
+    if not os.path.exists(local_path):
+        sys.exit(f"Файл не найден: {local_path}. Сначала запустите generate_data.py")
+
+    s3 = boto3.client(
+        "s3",
+        endpoint_url=ENDPOINT,
+        aws_access_key_id=ACCESS_KEY,
+        aws_secret_access_key=SECRET_KEY,
+    )
+
+    buckets = [b["Name"] for b in s3.list_buckets()["Buckets"]]
+    if BUCKET not in buckets:
+        s3.create_bucket(Bucket=BUCKET)
+        print(f"Создан бакет: {BUCKET}")
+
+    size_mb = os.path.getsize(local_path) / 1024 / 1024
+    print(f"Загружаем {local_path} ({size_mb:.1f} МиБ) -> s3://{BUCKET}/{S3_KEY} ...")
+    s3.upload_file(local_path, BUCKET, S3_KEY)
+
+    print("\nОбъекты в бакете raw:")
+    for obj in s3.list_objects_v2(Bucket=BUCKET).get("Contents", []):
+        print(f"  s3://{BUCKET}/{obj['Key']}  {obj['Size'] / 1024 / 1024:.1f} МиБ")
+
+
+if __name__ == "__main__":
+    main()
+
+
+Python-скрипт для преобразования CSV в Parquet:
+
+"""Шаг 2. Явная схема, проверки, CSV → Parquet и одинаковый SQL-запрос.
+
+Будущий запуск на подготовленном стенде:
+    docker compose exec spark spark-submit /scripts/02_csv_to_parquet.py
+
+Корректные события без цены сохраняются. Набор синтетический; ограничения
+и трактовка финансовых полей описаны в ../DATASET.md.
+"""
+
+import time
+
+from pyspark.sql import SparkSession, functions as F, types as T
+
+CSV_PATH = "s3a://raw/events/2026/events.csv"
+PARQUET_PATH = "s3a://datalake/warehouse/events_parquet"
+FINANCIAL_FIELDS = {"price_rub", "quantity", "payment_method"}
+EVENT_TYPES = ["page_view", "item_view", "click", "search", "add_to_cart",
+               "remove_from_cart", "purchase", "refund"]
+PAYMENT_METHODS = ["card", "sbp", "wallet", "cash_on_delivery", "installment"]
+
+# CSV не хранит типы. Даже обязательные поля проверяем по значениям после чтения:
+# nullable=False само по себе не является проверкой качества CSV в Spark.
+EVENT_SCHEMA = T.StructType([
+    T.StructField("event_id", T.StringType()),
+    T.StructField("user_id", T.IntegerType()),
+    T.StructField("session_id", T.StringType()),
+    T.StructField("event_ts", T.TimestampType()),
+    T.StructField("event_date", T.DateType()),
+    T.StructField("event_type", T.StringType()),
+    T.StructField("platform", T.StringType()),
+    T.StructField("device_type", T.StringType()),
+    T.StructField("os_version", T.StringType()),
+    T.StructField("app_version", T.StringType()),
+    T.StructField("region", T.StringType()),
+    T.StructField("city", T.StringType()),
+    T.StructField("referrer", T.StringType()),
+    T.StructField("category_id", T.IntegerType()),
+    T.StructField("category_name", T.StringType()),
+    T.StructField("price_rub", T.DecimalType(12, 2)),
+    T.StructField("quantity", T.IntegerType()),
+    T.StructField("currency", T.StringType()),
+    T.StructField("payment_method", T.StringType()),
+    T.StructField("duration_ms", T.IntegerType()),
+    T.StructField("ab_group", T.StringType()),
+])
+
+QUERY = """
+    SELECT count(*) AS purchase_events, avg(price_rub) AS mean_purchase_price
+    FROM {view}
+    WHERE event_type = 'purchase'
+      AND event_date >= DATE '2026-09-01'
+      AND event_date < DATE '2026-10-01'
+"""
+
+
+def dir_size_mb(spark, path):
+    jvm = spark._jvm
+    conf = spark._jsc.hadoopConfiguration()
+    fs = jvm.org.apache.hadoop.fs.FileSystem.get(jvm.java.net.URI.create(path), conf)
+    summary = fs.getContentSummary(jvm.org.apache.hadoop.fs.Path(path))
+    return summary.getLength() / 1024 / 1024
+
+
+def validate_events(df):
+    invalid = F.lit(False)
+    for field in EVENT_SCHEMA.fields:
+        if field.name not in FINANCIAL_FIELDS:
+            invalid = invalid | F.col(field.name).isNull()
+            if isinstance(field.dataType, T.StringType):
+                invalid = invalid | (F.trim(F.col(field.name)) == "")
+
+    financial = F.col("event_type").isin("purchase", "refund")
+    bad_financial = (
+        F.col("price_rub").isNull() | (F.col("price_rub") <= 0)
+        | F.col("quantity").isNull() | ~F.col("quantity").between(1, 4)
+        | F.col("payment_method").isNull()
+        | ~F.col("payment_method").isin(PAYMENT_METHODS)
+    )
+    unexpected_financial = (
+        F.col("price_rub").isNotNull() | F.col("quantity").isNotNull()
+        | F.col("payment_method").isNotNull()
+    )
+    invalid = (
+        invalid | ~F.col("event_type").isin(EVENT_TYPES)
+        | (F.col("event_date") != F.to_date("event_ts"))
+        | (F.col("event_date") < F.lit("2026-09-01").cast("date"))
+        | (F.col("event_date") >= F.lit("2026-11-30").cast("date"))
+        | (F.col("currency") != "RUB")
+        | (financial & bad_financial)
+        | (~financial & unexpected_financial)
+    )
+    metrics = df.agg(
+        F.count("*").alias("rows"),
+        F.countDistinct("event_id").alias("unique_ids"),
+        F.sum(F.when(invalid, 1).otherwise(0)).alias("invalid_rows"),
+    ).first()
+    if metrics.rows == 0:
+        raise ValueError("CSV пуст: для демонстрации нужны события")
+    if metrics.invalid_rows or metrics.unique_ids != metrics.rows:
+        raise ValueError(f"Проверки не пройдены: {metrics.asDict()}")
+    print(f"Проверки CSV: {metrics.rows:,} строк; обязательные поля, даты, "
+          "финансовые поля и уникальность event_id — OK")
+    print("События без цены сохранены: для nonfinancial это допустимый null")
+    return metrics.rows
+
+
+def main():
+    spark = (SparkSession.builder.appName("csv-to-parquet")
+             .config("spark.sql.session.timeZone", "UTC").getOrCreate())
+    spark.sparkContext.setLogLevel("WARN")
+    try:
+        print("== CSV: явная схема 21 поля, Decimal(12,2), время UTC ==")
+        df = (spark.read.schema(EVENT_SCHEMA)
+              .option("header", True).option("enforceSchema", False)
+              .option("mode", "FAILFAST").option("nullValue", "")
+              .option("timestampFormat", "yyyy-MM-dd HH:mm:ss")
+              .option("dateFormat", "yyyy-MM-dd").csv(CSV_PATH))
+        df.printSchema()
+        count = validate_events(df)
+
+        print("\n== Parquet: все события, snappy, партиции event_date ==")
+        (df.write.mode("overwrite").option("compression", "snappy")
+         .partitionBy("event_date").parquet(PARQUET_PATH))
+        parquet_df = spark.read.parquet(PARQUET_PATH)
+        csv_types = {field.name: field.dataType for field in df.schema.fields}
+        parquet_types = {field.name: field.dataType for field in parquet_df.schema.fields}
+        if csv_types != parquet_types:
+            raise ValueError("Имена или типы полей изменились после записи Parquet")
+        print("Имена и типы всех 21 поля CSV = Parquet (порядок колонок не сравниваем)")
+        parquet_count = parquet_df.count()
+        if parquet_count != count:
+            raise ValueError(f"Количество строк изменилось: CSV={count}, "
+                             f"Parquet={parquet_count}")
+        print(f"Строки CSV = Parquet: {count:,}")
+        csv_mb = dir_size_mb(spark, CSV_PATH)
+        pq_mb = dir_size_mb(spark, PARQUET_PATH)
+        print(f"Размер CSV: {csv_mb:.2f} МиБ; Parquet: {pq_mb:.2f} МиБ")
+        if pq_mb > 0:
+            print(f"Отношение размеров CSV/Parquet: {csv_mb / pq_mb:.2f}")
+
+        df.createOrReplaceTempView("events_csv")
+        parquet_df.createOrReplaceTempView("events_parquet")
+        print("\n== Один запрос: COUNT(*) и AVG(price_rub), покупки сентября ==")
+        print(QUERY.format(view="events_csv"))
+        print("По 3 измерения каждого формата; первый замер отдельно. "
+              "Это не холодный старт: проверки и запись уже читали данные.")
+        results = {}
+        for trial in range(1, 4):
+            # Чередование порядка уменьшает, но не устраняет влияние прогрева.
+            formats = ("csv", "parquet") if trial % 2 else ("parquet", "csv")
+            for fmt in formats:
+                started = time.perf_counter()
+                result = spark.sql(QUERY.format(view=f"events_{fmt}")).first()
+                elapsed = time.perf_counter() - started
+                if results and result != next(iter(results.values())):
+                    raise ValueError(f"Результат запроса изменился: {fmt}: {result}")
+                results[fmt] = result
+                label = "первый замер" if trial == 1 else f"повтор {trial}"
+                print(f"{fmt.upper()}, {label}: {elapsed:.3f} с; {result.asDict()}")
+        print("Результаты CSV = Parquet во всех замерах.")
+        print("Время зависит от кэшей, прогрева, файлов и среды; "
+              "преимущество формата по скорости не гарантируется.")
+    finally:
+        spark.stop()
+
+
+if __name__ == "__main__":
+    main()
+
+
+Python-скрипт для создания и работы с Iceberg:
+
+"""Шаг 3. Две записи в учебную Iceberg-таблицу из одного Parquet-набора."""
+
+from pyspark.sql import SparkSession, functions as F
+
+STUDENT = "korneva"
+DATASET = "wikipedia_pageviews_2020"
+TABLE = f"lakehouse.{STUDENT}.{DATASET}"
+PARQUET_PATH = "s3a://datalake/warehouse/pageviews_parquet"
+BOUNDARY = "2020-03-01"
+
+
+def snapshot_ids(spark):
+    return {row.snapshot_id for row in
+            spark.sql(f"SELECT snapshot_id FROM {TABLE}.snapshots").collect()}
+
+
+def show_snapshots(spark, note: str):
+    print(f"\n== snapshots ({note}) ==")
+    print(f"-- Spark: SELECT * FROM {TABLE}.snapshots")
+    print(f"-- Trino: SELECT * FROM lakehouse.{STUDENT}.\"{DATASET}$snapshots\"")
+    spark.sql(f"""
+        SELECT snapshot_id,
+               committed_at,
+               operation,
+               summary['total-records'] AS total_records
+        FROM {TABLE}.snapshots
+        ORDER BY committed_at
+    """).show(100, truncate=False)
+
+
+def main():
+    spark = (SparkSession.builder.appName("iceberg-pageviews")
+             .config("spark.sql.session.timeZone", "UTC").getOrCreate())
+    spark.sparkContext.setLogLevel("WARN")
+    try:
+        print("== Проверяем две непересекающиеся порции до записи ==")
+        source = spark.read.parquet(PARQUET_PATH)
+        before_boundary = F.col("date") < F.lit(BOUNDARY).cast("date")
+        after_boundary = F.col("date") >= F.lit(BOUNDARY).cast("date")
+
+        metrics = source.agg(
+            F.count("*").alias("rows"),
+            F.countDistinct("date", "article").alias("unique_keys"),
+            F.sum(F.when(before_boundary, 1).otherwise(0)).alias("first_batch"),
+            F.sum(F.when(after_boundary, 1).otherwise(0)).alias("second_batch"),
+            F.sum(F.when(F.col("date").isNull(), 1).otherwise(0)).alias("bad_dates"),
+            F.sum(F.when(F.col("views") < 0, 1).otherwise(0)).alias("negative_views"),
+        ).first()
+
+        overlap = source.filter(before_boundary & after_boundary).count()
+
+        if (metrics.rows == 0
+                or metrics.unique_keys != metrics.rows
+                or metrics.bad_dates
+                or metrics.negative_views
+                or not metrics.first_batch
+                or not metrics.second_batch
+                or metrics.first_batch + metrics.second_batch != metrics.rows
+                or overlap != 0):
+            raise ValueError(
+                f"Нужны уникальные ключи (date, article), согласованные даты, "
+                f"неотрицательные views и две непустые непересекающиеся порции: "
+                f"{metrics.asDict()}, overlap={overlap}"
+            )
+
+        print(f"Проверки до записи: {metrics.asDict()}")
+        print(f"Всего строк:        {metrics.rows:,}")
+        print(f"Уникальных ключей:  {metrics.unique_keys:,} (date, article)")
+        print(f"Порция 1 (< {BOUNDARY}):  {metrics.first_batch:,}")
+        print(f"Порция 2 (>= {BOUNDARY}): {metrics.second_batch:,}")
+        print(f"Сумма порций = total: {metrics.first_batch + metrics.second_batch == metrics.rows}")
+        print(f"Пересечение порций:   {overlap}")
+
+        spark.sql(f"CREATE DATABASE IF NOT EXISTS lakehouse.{STUDENT}")
+        previous_ids = snapshot_ids(spark) if spark.catalog.tableExists(TABLE) else set()
+
+        print(f"\n== Запись 1: CTAS первой порции, date < {BOUNDARY} ==")
+        spark.sql(f"""
+            CREATE OR REPLACE TABLE {TABLE}
+            USING iceberg
+            PARTITIONED BY (months(date))
+            AS SELECT * FROM parquet.`{PARQUET_PATH}`
+            WHERE date < DATE '{BOUNDARY}'
+        """)
+        first_count = spark.table(TABLE).count()
+        if first_count != metrics.first_batch:
+            raise ValueError("Число строк после CTAS не совпало с первой порцией")
+        after_first_ids = snapshot_ids(spark)
+        print(f"После записи 1: {first_count:,} строк; "
+              f"новые snapshots: {sorted(after_first_ids - previous_ids)}")
+
+        print(f"\n== Запись 2: INSERT второй порции, date >= {BOUNDARY} ==")
+        spark.sql(f"""
+            INSERT INTO {TABLE}
+            SELECT * FROM parquet.`{PARQUET_PATH}`
+            WHERE date >= DATE '{BOUNDARY}'
+        """)
+        final = spark.table(TABLE).agg(
+            F.count("*").alias("rows"),
+            F.countDistinct("date", "article").alias("unique_keys"),
+        ).first()
+        if final.rows != metrics.rows or final.unique_keys != metrics.rows:
+            raise ValueError(f"Финальные строки/ключи не совпали: {final}")
+        after_second_ids = snapshot_ids(spark)
+        print(f"После записи 2: {final.rows:,} строк; "
+              f"новые snapshots: {sorted(after_second_ids - after_first_ids)}")
+        print("Проверка: все строки Parquet сохранены в Iceberg "
+              "без дублей ключа (date, article).")
+
+        show_snapshots(spark, "после двух записей")
+
+        print("\n== Тот же аналитический вопрос: pageviews за январь–апрель 2020 ==")
+        print(f"""
+SELECT count(*)   AS pageviews,
+       avg(views) AS mean_views
+FROM {TABLE}
+WHERE date >= DATE '2020-01-01'
+  AND date <  DATE '2020-05-01'
+""".strip())
+        spark.sql(f"""
+            SELECT count(*)   AS pageviews,
+                   avg(views) AS mean_views
+            FROM {TABLE}
+            WHERE date >= DATE '2020-01-01'
+              AND date <  DATE '2020-05-01'
+        """).show(truncate=False)
+        print("Вторая порция не меняет результат за январь–апрель, "
+              "но увеличивает общее число строк.")
+
+        print("\n== Схема из метаданных Iceberg ==")
+        spark.sql(f"DESCRIBE TABLE {TABLE}").show(30, truncate=False)
+
+    finally:
+        spark.stop()
+
+
+if __name__ == "__main__":
+    main()

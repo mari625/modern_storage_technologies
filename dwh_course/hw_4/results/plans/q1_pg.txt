@@ -1,0 +1,24 @@
+Sort  (cost=16.87..16.88 rows=1 width=137) (actual time=0.417..0.418 rows=3 loops=1)
+  Sort Key: (to_char((s.sales_date)::timestamp with time zone, 'YYYY-MM-DD'::text)), p.class
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=31
+  ->  GroupAggregate  (cost=16.76..16.86 rows=1 width=137) (actual time=0.184..0.193 rows=3 loops=1)
+        Group Key: s.sales_date, p.class
+        Buffers: shared hit=28
+        ->  Incremental Sort  (cost=16.76..16.80 rows=2 width=27) (actual time=0.087..0.088 rows=5 loops=1)
+              Sort Key: s.sales_date, p.class, s.sales_id
+              Presorted Key: s.sales_date
+              Full-sort Groups: 1  Sort Method: quicksort  Average Memory: 25kB  Peak Memory: 25kB
+              Buffers: shared hit=28
+              ->  Nested Loop  (cost=0.70..16.75 rows=1 width=27) (actual time=0.039..0.049 rows=5 loops=1)
+                    Buffers: shared hit=22
+                    ->  Index Scan using idx_fact_sale_customer_date on fact_sale s  (cost=0.42..8.44 rows=1 width=30) (actual time=0.028..0.029 rows=5 loops=1)
+                          Index Cond: ((customer_key = 61234) AND (sales_date >= '2018-03-01'::date) AND (sales_date < '2018-03-02'::date))
+                          Buffers: shared hit=7
+                    ->  Index Scan using idx_dim_product_key on dim_product p  (cost=0.27..8.29 rows=1 width=13) (actual time=0.002..0.003 rows=1 loops=5)
+                          Index Cond: (product_key = s.product_key)
+                          Buffers: shared hit=15
+Planning:
+  Buffers: shared hit=194
+Planning Time: 0.678 ms
+Execution Time: 0.508 ms

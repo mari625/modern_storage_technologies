@@ -1,0 +1,71 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: sales
+      - name: products
+      - name: customers
+      - name: employees
+      - name: sales_second_source
+
+models:
+  - name: dim_product
+    columns:
+      - name: product_key
+        tests: [unique, not_null]
+      - name: product_id
+        tests: [not_null]
+      - name: product_name
+        tests: [not_null]
+      - name: price
+        tests: [not_null]
+  - name: dim_customer
+    columns:
+      - name: customer_key
+        tests: [unique, not_null]
+      - name: customer_id
+        tests: [not_null]
+      - name: first_name
+        tests: [not_null]
+      - name: last_name
+        tests: [not_null]
+  - name: dim_employee
+    columns:
+      - name: employee_key
+        tests: [unique, not_null]
+      - name: employee_id
+        tests: [not_null]
+      - name: first_name
+        tests: [not_null]
+      - name: last_name
+        tests: [not_null]
+      - name: birthdate
+        tests: [not_null]
+      - name: gender
+        tests: 
+          - accepted_values:
+              values: ['M', 'F']
+  - name: fact_sale
+    columns:
+      - name: sales_id
+        tests: [unique, not_null]
+      - name: product_key
+        tests:
+          - not_null
+          - relationships: {to: "ref('dim_product')", field: product_key}
+      - name: customer_key
+        tests:
+          - not_null
+          - relationships: {to: "ref('dim_customer')", field: customer_key}
+      - name: employee_key
+        tests:
+          - not_null
+          - relationships: {to: "ref('dim_employee')", field: employee_key}
+      - name: quantity
+        tests: [not_null]
+      - name: discount
+        tests: [not_null]
+      - name: revenue
+        tests: [not_null]

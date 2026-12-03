@@ -2,14 +2,14 @@ name: hse-dwh-hw5
 
 services:
   spark-notebook:
-    image: jupyter/pyspark-notebook:spark-3.5.0
+    build: ./spark
     container_name: hse-dwh-hw5-spark
     environment:
       - JUPYTER_ENABLE_LAB=yes
       - GRANT_SUDO=yes
     ports:
-      - "127.0.0.1:8888:8888"   # Jupyter Lab
-      - "127.0.0.1:4040:4040"   # Spark Web UI
+      - "127.0.0.1:8888:8888"
+      - "127.0.0.1:4040:4040"
     volumes:
       - .:/home/jovyan/work
     networks: [hw_5_net]

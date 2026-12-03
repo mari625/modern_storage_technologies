@@ -6,7 +6,9 @@ import os
 
 spark = SparkSession.builder \
     .appName("HW5_DataPrep") \
-    .master("local[4]") \
+    .master("local[2]") \
+    .config("spark.driver.memory", "4g") \
+    .config("spark.executor.memory", "4g") \
     .getOrCreate()
 
 os.makedirs("results", exist_ok=True)
@@ -52,12 +54,12 @@ control_raw = spark.read.parquet("data/control_set_raw.parquet")
 control_assembled = assembler.transform(control_raw)
 control_scaled = scaler_model.transform(control_assembled)
 
-control_final = control_scaled.select("id", "scaled_features")
-control_final.write.parquet("data/control_set.parquet", mode="overwrite")
-print("Control set scaled and saved to data/control_set.parquet")
+control_final = control_scaled.select("id", "scaled_features").coalesce(1)
+control_final.write.parquet("data/control_set_single.parquet", mode="overwrite")
+print("Control set scaled and saved to data/control_set_single.parquet")
 
-df_final = df_scaled.select("id", "scaled_features")
-df_final.write.parquet("data/processed_data.parquet", mode="overwrite")
-print("Main dataset saved to data/processed_data.parquet")
+df_final = df_scaled.select("id", "scaled_features").coalesce(1)
+df_final.write.parquet("data/processed_data_single.parquet", mode="overwrite")
+print("Main dataset saved to data/processed_data_single.parquet")
 
 spark.stop()

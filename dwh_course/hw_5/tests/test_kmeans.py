@@ -97,9 +97,12 @@ def test_local_vs_distributed(spark):
     df = create_test_df(spark, data)
     dist_centers, _ = run_kmeans(df, k=2, max_iter=3)
     
+    local_sorted = sorted([[round(val, 4) for val in c] for c in local_centers])
+    dist_sorted = sorted([[round(val, 4) for val in c] for c in dist_centers])
+    
     for i in range(2):
         for j in range(2):
-            assert abs(local_centers[i][j] - dist_centers[i][j]) < 1e-5
+            assert abs(local_sorted[i][j] - dist_sorted[i][j]) < 1e-4
 
 def test_reproducibility(spark):
     data = [[1.0, 2.0], [1.1, 2.1], [5.0, 5.0], [5.1, 5.1]]

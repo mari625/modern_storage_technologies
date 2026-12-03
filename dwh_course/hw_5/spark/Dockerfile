@@ -11,7 +11,8 @@ RUN pip install --no-cache-dir \
     matplotlib \
     seaborn \
     pyspark==3.5.0 \
-    pytest
+    pytest \
+    tabulate
 
 USER ${NB_UID}
 

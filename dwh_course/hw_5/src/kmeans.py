@@ -42,12 +42,13 @@ def merge_stats(a, b):
     cost = a[2] + b[2]
     return count, vector_sum, cost
 
-def run_kmeans(spark, data_path, k=5, max_iter=20, tol=0.001):
-    print(f"Loading data from {data_path}...")
-    df = spark.read.parquet(data_path).select("id", F.col("scaled_features").alias("features"))
+def run_kmeans(df, k=5, max_iter=20, tol=0.001):
     df.cache()
-    
     total_points = df.count()
+    
+    if total_points == 0:
+        raise ValueError("Empty DataFrame passed to KMeans")
+        
     print(f"Total points: {total_points}")
     
     print("Initializing centers...")
@@ -137,6 +138,7 @@ def run_kmeans(spark, data_path, k=5, max_iter=20, tol=0.001):
     
     bc_final_centers.destroy()
     print("Done!")
+    return centers, history
 
 if __name__ == "__main__":
     spark = SparkSession.builder \
@@ -147,10 +149,12 @@ if __name__ == "__main__":
         .getOrCreate()
     
     spark.sparkContext.setLogLevel("WARN")
+
+    print("Loading data from data/processed_data_single.parquet...")
+    df_main = spark.read.parquet("data/processed_data_single.parquet").select("id", F.col("scaled_features").alias("features"))
     
     run_kmeans(
-        spark=spark,
-        data_path="data/processed_data_single.parquet", 
+        df=df_main, 
         k=5,
         max_iter=15,
         tol=0.001

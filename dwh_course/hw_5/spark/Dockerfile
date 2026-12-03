@@ -10,7 +10,8 @@ RUN pip install --no-cache-dir \
     pyyaml \
     matplotlib \
     seaborn \
-    pyspark==3.5.0
+    pyspark==3.5.0 \
+    pytest
 
 USER ${NB_UID}
 

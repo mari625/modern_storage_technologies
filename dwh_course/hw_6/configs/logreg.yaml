@@ -1,0 +1,17 @@
+data:
+  train_path: "/home/jovyan/work/data/train.parquet"
+  valid_path: "/home/jovyan/work/data/valid.parquet"
+  features_col: "features"
+  label_col: "label"
+
+training:
+  learning_rate: 0.1
+  reg_lambda: 0.01
+  max_iter: 50
+  tolerance: 1e-4
+  early_stopping_rounds: 5
+  seed: 42
+
+output:
+  results_dir: "/home/jovyan/work/results/"
+  log_file: "learning_curve.csv"

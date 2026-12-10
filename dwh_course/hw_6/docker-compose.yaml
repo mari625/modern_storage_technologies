@@ -2,7 +2,10 @@ version: '3.8'
 
 services:
   spark-master:
-    image: bitnami/spark:3.5
+    build:
+      context: ./spark
+      dockerfile: Dockerfile
+    image: custom-spark:3.5
     container_name: spark-master
     environment:
       - SPARK_MODE=master
@@ -14,16 +17,21 @@ services:
       - "8080:8080"
       - "7077:7077"
     volumes:
-      - .:/home/jovyan/work
+      - .:/app
+      - spark_data:/opt/data
+    mem_limit: 1500m   # Ограничиваем мастера, чтобы он не съел лишнего
 
   spark-worker-1:
-    image: bitnami/spark:3.5
+    build:
+      context: ./spark
+      dockerfile: Dockerfile
+    image: custom-spark:3.5
     container_name: spark-worker-1
     environment:
       - SPARK_MODE=worker
       - SPARK_MASTER_URL=spark://spark-master:7077
-      - SPARK_WORKER_MEMORY=2G
-      - SPARK_WORKER_CORES=2
+      - SPARK_WORKER_MEMORY=1G 
+      - SPARK_WORKER_CORES=1 
       - SPARK_RPC_AUTHENTICATION_ENABLED=no
       - SPARK_RPC_ENCRYPTION_ENABLED=no
       - SPARK_LOCAL_STORAGE_ENCRYPTION_ENABLED=no
@@ -31,16 +39,21 @@ services:
     depends_on:
       - spark-master
     volumes:
-      - .:/home/jovyan/work
+      - .:/app
+      - spark_data:/opt/data
+    mem_limit: 2500m 
 
   spark-worker-2:
-    image: bitnami/spark:3.5
+    build:
+      context: ./spark
+      dockerfile: Dockerfile
+    image: custom-spark:3.5
     container_name: spark-worker-2
     environment:
       - SPARK_MODE=worker
       - SPARK_MASTER_URL=spark://spark-master:7077
-      - SPARK_WORKER_MEMORY=2G
-      - SPARK_WORKER_CORES=2
+      - SPARK_WORKER_MEMORY=1G
+      - SPARK_WORKER_CORES=1
       - SPARK_RPC_AUTHENTICATION_ENABLED=no
       - SPARK_RPC_ENCRYPTION_ENABLED=no
       - SPARK_LOCAL_STORAGE_ENCRYPTION_ENABLED=no
@@ -48,18 +61,9 @@ services:
     depends_on:
       - spark-master
     volumes:
-      - .:/home/jovyan/work
+      - .:/app
+      - spark_data:/opt/data
+    mem_limit: 2500m
 
-  jupyter:
-    image: jupyter/pyspark-notebook:spark-3.5.0
-    container_name: pyspark-jupyter
-    ports:
-      - "8888:8888"
-    environment:
-      - JUPYTER_ENABLE_LAB=yes
-      - SPARK_MASTER=spark://spark-master:7077
-    volumes:
-      - .:/home/jovyan/work
-    depends_on:
-      - spark-master
-    command: start-notebook.sh --NotebookApp.token=''
+volumes:
+  spark_data:

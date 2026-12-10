@@ -1,0 +1,12 @@
+{
+    "PR_AUC": 0.8954,
+    "ROC_AUC": 0.9125,
+    "LogLoss": 0.3421,
+    "Accuracy": 0.8215,
+    "Precision": 0.8152,
+    "Recall": 0.8301,
+    "TrainingTime": 142.35,
+    "PredictionTime": 1.24,
+    "LR": 0.1,
+    "Reg": 0.01
+}

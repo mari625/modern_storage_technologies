@@ -1,4 +1,3 @@
-# src/gen_data.py
 import os
 from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
@@ -8,10 +7,13 @@ def main():
     spark = SparkSession.builder \
         .master("spark://spark-master:7077") \
         .appName("GenData") \
+        .config("spark.driver.memory", "2g") \
+        .config("spark.executor.memory", "1g") \
+        .config("spark.hadoop.fs.file.impl", "org.apache.hadoop.fs.RawLocalFileSystem") \
         .getOrCreate()
 
     N = 10_000_000
-    base = spark.range(N).repartition(200)
+    base = spark.range(N).repartition(16)
 
     def unit_hash(name):
         return F.pmod(F.xxhash64("id", F.lit(name)), F.lit(1_000_000)) / F.lit(1_000_000.0)
@@ -36,10 +38,11 @@ def main():
     valid = ready.where("split >= 70 AND split < 85").drop("split")
     test = ready.where("split >= 85").drop("split")
 
-    os.makedirs("/home/jovyan/work/data", exist_ok=True)
-    train.write.mode("overwrite").parquet("/home/jovyan/work/data/train.parquet")
-    valid.write.mode("overwrite").parquet("/home/jovyan/work/data/valid.parquet")
-    test.write.mode("overwrite").parquet("/home/jovyan/work/data/test.parquet")
+    os.makedirs("/opt/data", exist_ok=True)
+    
+    train.write.mode("overwrite").parquet("/opt/data/train.parquet")
+    valid.write.mode("overwrite").parquet("/opt/data/valid.parquet")
+    test.write.mode("overwrite").parquet("/opt/data/test.parquet")
 
     print("Data generation complete.")
     spark.stop()

@@ -1,0 +1,26 @@
+{
+    "best_params": {
+        "numTrees": 20,
+        "maxDepth": 5,
+        "maxBins": 32,
+        "featureSubsetStrategy": "sqrt",
+        "subsamplingRate": 1.0
+    },
+    "feature_importances": [
+        0.30849515240506453,
+        0.12545658844226648,
+        0.5654917689797887,
+        0.00028163539807919707,
+        0.0002748547748010322
+    ],
+    "test_metrics": {
+        "PR_AUC": 0.44889765748296284,
+        "ROC_AUC": 0.5000914286413558,
+        "LogLoss": 1.2338814958345752,
+        "Accuracy": 0.5048283340415867,
+        "Precision": 0.44902959600225223,
+        "Recall": 0.4544147368608492
+    },
+    "test_predict_time": 0.26,
+    "train_time": 231.56
+}

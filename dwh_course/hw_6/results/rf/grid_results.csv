@@ -1,0 +1,2 @@
+numTrees,maxDepth,maxBins,featureSubsetStrategy,subsamplingRate,TrainTime,ValPredictTime,Val_PR_AUC,Val_ROC_AUC,Val_LogLoss,Val_Accuracy,Val_Precision,Val_Recall
+20,5,32,sqrt,1.0,231.56,0.16,0.4487813723713574,0.5001436595855956,1.2336924138192977,0.5045842383803958,0.4485566910375904,0.45377715505777577

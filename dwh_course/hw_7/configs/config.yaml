@@ -1,0 +1,14 @@
+split:
+  train_frac: 0.70
+  valid_frac: 0.15
+  test_frac: 0.15
+  min_train: 1
+  tie_breaker: movieId
+  buckets: 4
+  shuffle_partitions: 256
+
+data:
+  ratings: data/ml-20m/ratings.csv
+  out_dir: results
+  work_dir: work
+  

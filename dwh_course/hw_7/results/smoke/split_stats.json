@@ -1,0 +1,5101 @@
+{
+  "rows_source": 1000000,
+  "rows_train": 697035,
+  "rows_valid": 149824,
+  "rows_test": 153141,
+  "train_valid_overlap": 0,
+  "valid_test_overlap": 0,
+  "train_test_overlap": 0,
+  "train_valid_time_violations": 0,
+  "valid_test_time_violations": 0,
+  "profile": {
+    "train": {
+      "n_users": 6743,
+      "avg_records_per_user": 103.37164466854516,
+      "median_records_per_user": 49.0,
+      "min_records": 14,
+      "max_records": 1897
+    },
+    "valid": {
+      "n_users": 6743,
+      "avg_records_per_user": 22.219190271392556,
+      "median_records_per_user": 10.0,
+      "min_records": 3,
+      "max_records": 407
+    },
+    "test": {
+      "n_users": 6743,
+      "avg_records_per_user": 22.711107815512385,
+      "median_records_per_user": 11.0,
+      "min_records": 3,
+      "max_records": 407
+    }
+  },
+  "profile_histogram": [
+    {
+      "part": "test",
+      "records_per_user": 3,
+      "n_users": 241
+    },
+    {
+      "part": "test",
+      "records_per_user": 4,
+      "n_users": 734
+    },
+    {
+      "part": "test",
+      "records_per_user": 5,
+      "n_users": 609
+    },
+    {
+      "part": "test",
+      "records_per_user": 6,
+      "n_users": 494
+    },
+    {
+      "part": "test",
+      "records_per_user": 7,
+      "n_users": 294
+    },
+    {
+      "part": "test",
+      "records_per_user": 8,
+      "n_users": 370
+    },
+    {
+      "part": "test",
+      "records_per_user": 9,
+      "n_users": 289
+    },
+    {
+      "part": "test",
+      "records_per_user": 10,
+      "n_users": 230
+    },
+    {
+      "part": "test",
+      "records_per_user": 11,
+      "n_users": 230
+    },
+    {
+      "part": "test",
+      "records_per_user": 12,
+      "n_users": 215
+    },
+    {
+      "part": "test",
+      "records_per_user": 13,
+      "n_users": 147
+    },
+    {
+      "part": "test",
+      "records_per_user": 14,
+      "n_users": 149
+    },
+    {
+      "part": "test",
+      "records_per_user": 15,
+      "n_users": 138
+    },
+    {
+      "part": "test",
+      "records_per_user": 16,
+      "n_users": 142
+    },
+    {
+      "part": "test",
+      "records_per_user": 17,
+      "n_users": 117
+    },
+    {
+      "part": "test",
+      "records_per_user": 18,
+      "n_users": 116
+    },
+    {
+      "part": "test",
+      "records_per_user": 19,
+      "n_users": 112
+    },
+    {
+      "part": "test",
+      "records_per_user": 20,
+      "n_users": 119
+    },
+    {
+      "part": "test",
+      "records_per_user": 21,
+      "n_users": 89
+    },
+    {
+      "part": "test",
+      "records_per_user": 22,
+      "n_users": 68
+    },
+    {
+      "part": "test",
+      "records_per_user": 23,
+      "n_users": 68
+    },
+    {
+      "part": "test",
+      "records_per_user": 24,
+      "n_users": 60
+    },
+    {
+      "part": "test",
+      "records_per_user": 25,
+      "n_users": 67
+    },
+    {
+      "part": "test",
+      "records_per_user": 26,
+      "n_users": 59
+    },
+    {
+      "part": "test",
+      "records_per_user": 27,
+      "n_users": 50
+    },
+    {
+      "part": "test",
+      "records_per_user": 28,
+      "n_users": 36
+    },
+    {
+      "part": "test",
+      "records_per_user": 29,
+      "n_users": 55
+    },
+    {
+      "part": "test",
+      "records_per_user": 30,
+      "n_users": 55
+    },
+    {
+      "part": "test",
+      "records_per_user": 31,
+      "n_users": 51
+    },
+    {
+      "part": "test",
+      "records_per_user": 32,
+      "n_users": 54
+    },
+    {
+      "part": "test",
+      "records_per_user": 33,
+      "n_users": 46
+    },
+    {
+      "part": "test",
+      "records_per_user": 34,
+      "n_users": 26
+    },
+    {
+      "part": "test",
+      "records_per_user": 35,
+      "n_users": 50
+    },
+    {
+      "part": "test",
+      "records_per_user": 36,
+      "n_users": 48
+    },
+    {
+      "part": "test",
+      "records_per_user": 37,
+      "n_users": 28
+    },
+    {
+      "part": "test",
+      "records_per_user": 38,
+      "n_users": 19
+    },
+    {
+      "part": "test",
+      "records_per_user": 39,
+      "n_users": 45
+    },
+    {
+      "part": "test",
+      "records_per_user": 40,
+      "n_users": 30
+    },
+    {
+      "part": "test",
+      "records_per_user": 41,
+      "n_users": 32
+    },
+    {
+      "part": "test",
+      "records_per_user": 42,
+      "n_users": 29
+    },
+    {
+      "part": "test",
+      "records_per_user": 43,
+      "n_users": 19
+    },
+    {
+      "part": "test",
+      "records_per_user": 44,
+      "n_users": 31
+    },
+    {
+      "part": "test",
+      "records_per_user": 45,
+      "n_users": 26
+    },
+    {
+      "part": "test",
+      "records_per_user": 46,
+      "n_users": 23
+    },
+    {
+      "part": "test",
+      "records_per_user": 47,
+      "n_users": 30
+    },
+    {
+      "part": "test",
+      "records_per_user": 48,
+      "n_users": 23
+    },
+    {
+      "part": "test",
+      "records_per_user": 49,
+      "n_users": 18
+    },
+    {
+      "part": "test",
+      "records_per_user": 50,
+      "n_users": 27
+    },
+    {
+      "part": "test",
+      "records_per_user": 51,
+      "n_users": 28
+    },
+    {
+      "part": "test",
+      "records_per_user": 52,
+      "n_users": 15
+    },
+    {
+      "part": "test",
+      "records_per_user": 53,
+      "n_users": 13
+    },
+    {
+      "part": "test",
+      "records_per_user": 54,
+      "n_users": 24
+    },
+    {
+      "part": "test",
+      "records_per_user": 55,
+      "n_users": 12
+    },
+    {
+      "part": "test",
+      "records_per_user": 56,
+      "n_users": 15
+    },
+    {
+      "part": "test",
+      "records_per_user": 57,
+      "n_users": 12
+    },
+    {
+      "part": "test",
+      "records_per_user": 58,
+      "n_users": 16
+    },
+    {
+      "part": "test",
+      "records_per_user": 59,
+      "n_users": 19
+    },
+    {
+      "part": "test",
+      "records_per_user": 60,
+      "n_users": 18
+    },
+    {
+      "part": "test",
+      "records_per_user": 61,
+      "n_users": 13
+    },
+    {
+      "part": "test",
+      "records_per_user": 62,
+      "n_users": 19
+    },
+    {
+      "part": "test",
+      "records_per_user": 63,
+      "n_users": 7
+    },
+    {
+      "part": "test",
+      "records_per_user": 64,
+      "n_users": 16
+    },
+    {
+      "part": "test",
+      "records_per_user": 65,
+      "n_users": 18
+    },
+    {
+      "part": "test",
+      "records_per_user": 66,
+      "n_users": 13
+    },
+    {
+      "part": "test",
+      "records_per_user": 67,
+      "n_users": 5
+    },
+    {
+      "part": "test",
+      "records_per_user": 68,
+      "n_users": 10
+    },
+    {
+      "part": "test",
+      "records_per_user": 69,
+      "n_users": 11
+    },
+    {
+      "part": "test",
+      "records_per_user": 70,
+      "n_users": 12
+    },
+    {
+      "part": "test",
+      "records_per_user": 71,
+      "n_users": 18
+    },
+    {
+      "part": "test",
+      "records_per_user": 72,
+      "n_users": 9
+    },
+    {
+      "part": "test",
+      "records_per_user": 73,
+      "n_users": 12
+    },
+    {
+      "part": "test",
+      "records_per_user": 74,
+      "n_users": 5
+    },
+    {
+      "part": "test",
+      "records_per_user": 75,
+      "n_users": 10
+    },
+    {
+      "part": "test",
+      "records_per_user": 76,
+      "n_users": 16
+    },
+    {
+      "part": "test",
+      "records_per_user": 77,
+      "n_users": 7
+    },
+    {
+      "part": "test",
+      "records_per_user": 78,
+      "n_users": 11
+    },
+    {
+      "part": "test",
+      "records_per_user": 79,
+      "n_users": 8
+    },
+    {
+      "part": "test",
+      "records_per_user": 80,
+      "n_users": 11
+    },
+    {
+      "part": "test",
+      "records_per_user": 81,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 82,
+      "n_users": 4
+    },
+    {
+      "part": "test",
+      "records_per_user": 83,
+      "n_users": 8
+    },
+    {
+      "part": "test",
+      "records_per_user": 84,
+      "n_users": 12
+    },
+    {
+      "part": "test",
+      "records_per_user": 85,
+      "n_users": 6
+    },
+    {
+      "part": "test",
+      "records_per_user": 86,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 87,
+      "n_users": 8
+    },
+    {
+      "part": "test",
+      "records_per_user": 88,
+      "n_users": 7
+    },
+    {
+      "part": "test",
+      "records_per_user": 89,
+      "n_users": 6
+    },
+    {
+      "part": "test",
+      "records_per_user": 90,
+      "n_users": 7
+    },
+    {
+      "part": "test",
+      "records_per_user": 91,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 92,
+      "n_users": 8
+    },
+    {
+      "part": "test",
+      "records_per_user": 93,
+      "n_users": 6
+    },
+    {
+      "part": "test",
+      "records_per_user": 94,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 95,
+      "n_users": 4
+    },
+    {
+      "part": "test",
+      "records_per_user": 96,
+      "n_users": 6
+    },
+    {
+      "part": "test",
+      "records_per_user": 97,
+      "n_users": 6
+    },
+    {
+      "part": "test",
+      "records_per_user": 98,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 99,
+      "n_users": 8
+    },
+    {
+      "part": "test",
+      "records_per_user": 100,
+      "n_users": 6
+    },
+    {
+      "part": "test",
+      "records_per_user": 101,
+      "n_users": 4
+    },
+    {
+      "part": "test",
+      "records_per_user": 102,
+      "n_users": 4
+    },
+    {
+      "part": "test",
+      "records_per_user": 103,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 104,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 105,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 106,
+      "n_users": 5
+    },
+    {
+      "part": "test",
+      "records_per_user": 107,
+      "n_users": 9
+    },
+    {
+      "part": "test",
+      "records_per_user": 108,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 109,
+      "n_users": 4
+    },
+    {
+      "part": "test",
+      "records_per_user": 110,
+      "n_users": 5
+    },
+    {
+      "part": "test",
+      "records_per_user": 111,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 112,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 113,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 114,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 115,
+      "n_users": 4
+    },
+    {
+      "part": "test",
+      "records_per_user": 116,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 117,
+      "n_users": 7
+    },
+    {
+      "part": "test",
+      "records_per_user": 118,
+      "n_users": 4
+    },
+    {
+      "part": "test",
+      "records_per_user": 119,
+      "n_users": 5
+    },
+    {
+      "part": "test",
+      "records_per_user": 120,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 121,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 122,
+      "n_users": 6
+    },
+    {
+      "part": "test",
+      "records_per_user": 123,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 124,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 125,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 126,
+      "n_users": 4
+    },
+    {
+      "part": "test",
+      "records_per_user": 127,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 128,
+      "n_users": 4
+    },
+    {
+      "part": "test",
+      "records_per_user": 130,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 131,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 133,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 134,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 136,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 137,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 138,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 140,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 141,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 142,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 143,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 144,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 145,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 146,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 147,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 148,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 149,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 150,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 151,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 152,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 153,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 154,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 157,
+      "n_users": 5
+    },
+    {
+      "part": "test",
+      "records_per_user": 158,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 161,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 162,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 164,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 165,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 167,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 170,
+      "n_users": 4
+    },
+    {
+      "part": "test",
+      "records_per_user": 171,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 173,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 174,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 176,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 178,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 179,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 181,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 182,
+      "n_users": 3
+    },
+    {
+      "part": "test",
+      "records_per_user": 184,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 189,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 191,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 193,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 194,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 195,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 197,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 199,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 200,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 202,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 203,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 209,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 211,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 212,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 215,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 221,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 223,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 225,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 226,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 229,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 238,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 239,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 242,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 244,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 252,
+      "n_users": 2
+    },
+    {
+      "part": "test",
+      "records_per_user": 258,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 262,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 265,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 266,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 279,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 290,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 291,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 294,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 296,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 308,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 327,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 328,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 331,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 332,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 358,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 383,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 387,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 392,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 397,
+      "n_users": 1
+    },
+    {
+      "part": "test",
+      "records_per_user": 407,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 14,
+      "n_users": 379
+    },
+    {
+      "part": "train",
+      "records_per_user": 15,
+      "n_users": 128
+    },
+    {
+      "part": "train",
+      "records_per_user": 16,
+      "n_users": 240
+    },
+    {
+      "part": "train",
+      "records_per_user": 17,
+      "n_users": 128
+    },
+    {
+      "part": "train",
+      "records_per_user": 18,
+      "n_users": 195
+    },
+    {
+      "part": "train",
+      "records_per_user": 19,
+      "n_users": 95
+    },
+    {
+      "part": "train",
+      "records_per_user": 20,
+      "n_users": 90
+    },
+    {
+      "part": "train",
+      "records_per_user": 21,
+      "n_users": 155
+    },
+    {
+      "part": "train",
+      "records_per_user": 22,
+      "n_users": 89
+    },
+    {
+      "part": "train",
+      "records_per_user": 23,
+      "n_users": 154
+    },
+    {
+      "part": "train",
+      "records_per_user": 24,
+      "n_users": 85
+    },
+    {
+      "part": "train",
+      "records_per_user": 25,
+      "n_users": 141
+    },
+    {
+      "part": "train",
+      "records_per_user": 26,
+      "n_users": 52
+    },
+    {
+      "part": "train",
+      "records_per_user": 27,
+      "n_users": 72
+    },
+    {
+      "part": "train",
+      "records_per_user": 28,
+      "n_users": 127
+    },
+    {
+      "part": "train",
+      "records_per_user": 29,
+      "n_users": 61
+    },
+    {
+      "part": "train",
+      "records_per_user": 30,
+      "n_users": 90
+    },
+    {
+      "part": "train",
+      "records_per_user": 31,
+      "n_users": 51
+    },
+    {
+      "part": "train",
+      "records_per_user": 32,
+      "n_users": 91
+    },
+    {
+      "part": "train",
+      "records_per_user": 33,
+      "n_users": 55
+    },
+    {
+      "part": "train",
+      "records_per_user": 34,
+      "n_users": 46
+    },
+    {
+      "part": "train",
+      "records_per_user": 35,
+      "n_users": 122
+    },
+    {
+      "part": "train",
+      "records_per_user": 36,
+      "n_users": 44
+    },
+    {
+      "part": "train",
+      "records_per_user": 37,
+      "n_users": 83
+    },
+    {
+      "part": "train",
+      "records_per_user": 38,
+      "n_users": 46
+    },
+    {
+      "part": "train",
+      "records_per_user": 39,
+      "n_users": 86
+    },
+    {
+      "part": "train",
+      "records_per_user": 40,
+      "n_users": 40
+    },
+    {
+      "part": "train",
+      "records_per_user": 41,
+      "n_users": 28
+    },
+    {
+      "part": "train",
+      "records_per_user": 42,
+      "n_users": 102
+    },
+    {
+      "part": "train",
+      "records_per_user": 43,
+      "n_users": 43
+    },
+    {
+      "part": "train",
+      "records_per_user": 44,
+      "n_users": 77
+    },
+    {
+      "part": "train",
+      "records_per_user": 45,
+      "n_users": 33
+    },
+    {
+      "part": "train",
+      "records_per_user": 46,
+      "n_users": 68
+    },
+    {
+      "part": "train",
+      "records_per_user": 47,
+      "n_users": 28
+    },
+    {
+      "part": "train",
+      "records_per_user": 48,
+      "n_users": 33
+    },
+    {
+      "part": "train",
+      "records_per_user": 49,
+      "n_users": 65
+    },
+    {
+      "part": "train",
+      "records_per_user": 50,
+      "n_users": 27
+    },
+    {
+      "part": "train",
+      "records_per_user": 51,
+      "n_users": 78
+    },
+    {
+      "part": "train",
+      "records_per_user": 52,
+      "n_users": 30
+    },
+    {
+      "part": "train",
+      "records_per_user": 53,
+      "n_users": 65
+    },
+    {
+      "part": "train",
+      "records_per_user": 54,
+      "n_users": 16
+    },
+    {
+      "part": "train",
+      "records_per_user": 55,
+      "n_users": 32
+    },
+    {
+      "part": "train",
+      "records_per_user": 56,
+      "n_users": 61
+    },
+    {
+      "part": "train",
+      "records_per_user": 57,
+      "n_users": 25
+    },
+    {
+      "part": "train",
+      "records_per_user": 58,
+      "n_users": 53
+    },
+    {
+      "part": "train",
+      "records_per_user": 59,
+      "n_users": 24
+    },
+    {
+      "part": "train",
+      "records_per_user": 60,
+      "n_users": 42
+    },
+    {
+      "part": "train",
+      "records_per_user": 61,
+      "n_users": 22
+    },
+    {
+      "part": "train",
+      "records_per_user": 62,
+      "n_users": 43
+    },
+    {
+      "part": "train",
+      "records_per_user": 63,
+      "n_users": 21
+    },
+    {
+      "part": "train",
+      "records_per_user": 64,
+      "n_users": 21
+    },
+    {
+      "part": "train",
+      "records_per_user": 65,
+      "n_users": 36
+    },
+    {
+      "part": "train",
+      "records_per_user": 66,
+      "n_users": 22
+    },
+    {
+      "part": "train",
+      "records_per_user": 67,
+      "n_users": 33
+    },
+    {
+      "part": "train",
+      "records_per_user": 68,
+      "n_users": 18
+    },
+    {
+      "part": "train",
+      "records_per_user": 69,
+      "n_users": 14
+    },
+    {
+      "part": "train",
+      "records_per_user": 70,
+      "n_users": 68
+    },
+    {
+      "part": "train",
+      "records_per_user": 71,
+      "n_users": 18
+    },
+    {
+      "part": "train",
+      "records_per_user": 72,
+      "n_users": 44
+    },
+    {
+      "part": "train",
+      "records_per_user": 73,
+      "n_users": 20
+    },
+    {
+      "part": "train",
+      "records_per_user": 74,
+      "n_users": 50
+    },
+    {
+      "part": "train",
+      "records_per_user": 75,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 76,
+      "n_users": 19
+    },
+    {
+      "part": "train",
+      "records_per_user": 77,
+      "n_users": 36
+    },
+    {
+      "part": "train",
+      "records_per_user": 78,
+      "n_users": 19
+    },
+    {
+      "part": "train",
+      "records_per_user": 79,
+      "n_users": 28
+    },
+    {
+      "part": "train",
+      "records_per_user": 80,
+      "n_users": 16
+    },
+    {
+      "part": "train",
+      "records_per_user": 81,
+      "n_users": 33
+    },
+    {
+      "part": "train",
+      "records_per_user": 82,
+      "n_users": 26
+    },
+    {
+      "part": "train",
+      "records_per_user": 83,
+      "n_users": 14
+    },
+    {
+      "part": "train",
+      "records_per_user": 84,
+      "n_users": 33
+    },
+    {
+      "part": "train",
+      "records_per_user": 85,
+      "n_users": 19
+    },
+    {
+      "part": "train",
+      "records_per_user": 86,
+      "n_users": 40
+    },
+    {
+      "part": "train",
+      "records_per_user": 87,
+      "n_users": 15
+    },
+    {
+      "part": "train",
+      "records_per_user": 88,
+      "n_users": 34
+    },
+    {
+      "part": "train",
+      "records_per_user": 89,
+      "n_users": 17
+    },
+    {
+      "part": "train",
+      "records_per_user": 90,
+      "n_users": 13
+    },
+    {
+      "part": "train",
+      "records_per_user": 91,
+      "n_users": 42
+    },
+    {
+      "part": "train",
+      "records_per_user": 92,
+      "n_users": 12
+    },
+    {
+      "part": "train",
+      "records_per_user": 93,
+      "n_users": 33
+    },
+    {
+      "part": "train",
+      "records_per_user": 94,
+      "n_users": 11
+    },
+    {
+      "part": "train",
+      "records_per_user": 95,
+      "n_users": 28
+    },
+    {
+      "part": "train",
+      "records_per_user": 96,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 97,
+      "n_users": 16
+    },
+    {
+      "part": "train",
+      "records_per_user": 98,
+      "n_users": 25
+    },
+    {
+      "part": "train",
+      "records_per_user": 99,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 100,
+      "n_users": 21
+    },
+    {
+      "part": "train",
+      "records_per_user": 101,
+      "n_users": 17
+    },
+    {
+      "part": "train",
+      "records_per_user": 102,
+      "n_users": 20
+    },
+    {
+      "part": "train",
+      "records_per_user": 103,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 104,
+      "n_users": 15
+    },
+    {
+      "part": "train",
+      "records_per_user": 105,
+      "n_users": 16
+    },
+    {
+      "part": "train",
+      "records_per_user": 106,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 107,
+      "n_users": 17
+    },
+    {
+      "part": "train",
+      "records_per_user": 108,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 109,
+      "n_users": 18
+    },
+    {
+      "part": "train",
+      "records_per_user": 110,
+      "n_users": 9
+    },
+    {
+      "part": "train",
+      "records_per_user": 111,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 112,
+      "n_users": 21
+    },
+    {
+      "part": "train",
+      "records_per_user": 113,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 114,
+      "n_users": 22
+    },
+    {
+      "part": "train",
+      "records_per_user": 115,
+      "n_users": 15
+    },
+    {
+      "part": "train",
+      "records_per_user": 116,
+      "n_users": 21
+    },
+    {
+      "part": "train",
+      "records_per_user": 117,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 118,
+      "n_users": 11
+    },
+    {
+      "part": "train",
+      "records_per_user": 119,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 120,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 121,
+      "n_users": 19
+    },
+    {
+      "part": "train",
+      "records_per_user": 122,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 123,
+      "n_users": 17
+    },
+    {
+      "part": "train",
+      "records_per_user": 124,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 125,
+      "n_users": 18
+    },
+    {
+      "part": "train",
+      "records_per_user": 126,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 127,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 128,
+      "n_users": 15
+    },
+    {
+      "part": "train",
+      "records_per_user": 129,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 130,
+      "n_users": 16
+    },
+    {
+      "part": "train",
+      "records_per_user": 131,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 132,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 133,
+      "n_users": 22
+    },
+    {
+      "part": "train",
+      "records_per_user": 134,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 135,
+      "n_users": 19
+    },
+    {
+      "part": "train",
+      "records_per_user": 136,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 137,
+      "n_users": 11
+    },
+    {
+      "part": "train",
+      "records_per_user": 138,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 139,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 140,
+      "n_users": 18
+    },
+    {
+      "part": "train",
+      "records_per_user": 141,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 142,
+      "n_users": 19
+    },
+    {
+      "part": "train",
+      "records_per_user": 143,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 144,
+      "n_users": 19
+    },
+    {
+      "part": "train",
+      "records_per_user": 145,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 146,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 147,
+      "n_users": 16
+    },
+    {
+      "part": "train",
+      "records_per_user": 148,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 149,
+      "n_users": 17
+    },
+    {
+      "part": "train",
+      "records_per_user": 150,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 151,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 152,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 153,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 154,
+      "n_users": 18
+    },
+    {
+      "part": "train",
+      "records_per_user": 155,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 156,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 157,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 158,
+      "n_users": 13
+    },
+    {
+      "part": "train",
+      "records_per_user": 159,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 160,
+      "n_users": 11
+    },
+    {
+      "part": "train",
+      "records_per_user": 161,
+      "n_users": 15
+    },
+    {
+      "part": "train",
+      "records_per_user": 162,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 163,
+      "n_users": 9
+    },
+    {
+      "part": "train",
+      "records_per_user": 164,
+      "n_users": 9
+    },
+    {
+      "part": "train",
+      "records_per_user": 165,
+      "n_users": 17
+    },
+    {
+      "part": "train",
+      "records_per_user": 166,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 167,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 168,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 169,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 170,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 171,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 172,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 173,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 174,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 175,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 176,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 177,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 178,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 179,
+      "n_users": 12
+    },
+    {
+      "part": "train",
+      "records_per_user": 180,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 181,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 182,
+      "n_users": 16
+    },
+    {
+      "part": "train",
+      "records_per_user": 183,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 184,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 185,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 186,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 187,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 188,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 189,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 190,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 191,
+      "n_users": 9
+    },
+    {
+      "part": "train",
+      "records_per_user": 192,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 193,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 194,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 195,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 196,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 197,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 198,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 199,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 200,
+      "n_users": 12
+    },
+    {
+      "part": "train",
+      "records_per_user": 201,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 202,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 203,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 204,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 205,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 206,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 207,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 208,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 209,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 210,
+      "n_users": 10
+    },
+    {
+      "part": "train",
+      "records_per_user": 211,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 212,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 213,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 214,
+      "n_users": 9
+    },
+    {
+      "part": "train",
+      "records_per_user": 215,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 216,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 217,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 218,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 219,
+      "n_users": 9
+    },
+    {
+      "part": "train",
+      "records_per_user": 220,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 221,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 222,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 223,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 224,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 225,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 226,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 227,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 228,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 229,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 230,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 231,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 232,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 233,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 234,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 235,
+      "n_users": 12
+    },
+    {
+      "part": "train",
+      "records_per_user": 236,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 237,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 238,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 239,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 240,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 241,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 242,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 243,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 244,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 245,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 246,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 247,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 248,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 249,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 250,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 251,
+      "n_users": 8
+    },
+    {
+      "part": "train",
+      "records_per_user": 252,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 253,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 254,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 255,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 256,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 257,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 258,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 259,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 261,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 262,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 263,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 264,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 266,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 267,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 268,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 269,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 270,
+      "n_users": 7
+    },
+    {
+      "part": "train",
+      "records_per_user": 271,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 273,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 274,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 275,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 277,
+      "n_users": 9
+    },
+    {
+      "part": "train",
+      "records_per_user": 278,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 279,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 280,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 281,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 282,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 283,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 284,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 285,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 286,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 287,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 288,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 289,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 290,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 291,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 292,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 293,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 294,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 295,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 296,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 297,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 298,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 299,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 300,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 301,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 302,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 303,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 304,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 305,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 306,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 307,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 308,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 309,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 310,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 311,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 312,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 313,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 314,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 315,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 316,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 317,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 319,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 320,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 322,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 323,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 324,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 325,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 326,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 327,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 328,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 329,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 330,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 331,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 332,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 333,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 334,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 335,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 336,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 337,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 338,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 339,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 340,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 343,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 345,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 346,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 348,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 349,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 350,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 351,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 352,
+      "n_users": 6
+    },
+    {
+      "part": "train",
+      "records_per_user": 353,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 354,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 355,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 356,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 357,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 358,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 359,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 360,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 361,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 362,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 364,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 365,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 366,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 367,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 368,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 369,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 370,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 371,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 372,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 373,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 375,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 376,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 378,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 380,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 381,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 382,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 383,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 385,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 386,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 387,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 388,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 389,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 390,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 392,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 393,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 394,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 395,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 399,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 401,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 403,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 404,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 406,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 407,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 408,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 409,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 410,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 411,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 412,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 416,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 417,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 418,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 420,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 421,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 422,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 424,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 425,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 426,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 427,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 428,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 429,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 430,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 431,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 432,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 433,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 434,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 436,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 439,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 440,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 441,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 443,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 445,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 446,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 447,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 449,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 450,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 452,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 454,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 457,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 458,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 459,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 460,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 461,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 463,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 465,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 466,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 467,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 471,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 473,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 474,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 475,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 476,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 478,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 480,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 484,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 485,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 487,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 490,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 492,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 493,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 494,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 495,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 496,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 498,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 499,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 503,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 505,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 506,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 511,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 512,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 513,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 515,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 517,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 519,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 520,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 526,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 527,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 530,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 531,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 534,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 536,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 539,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 542,
+      "n_users": 5
+    },
+    {
+      "part": "train",
+      "records_per_user": 543,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 544,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 546,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 549,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 550,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 551,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 552,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 554,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 555,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 557,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 561,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 563,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 564,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 567,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 569,
+      "n_users": 4
+    },
+    {
+      "part": "train",
+      "records_per_user": 570,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 571,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 574,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 576,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 580,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 586,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 587,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 588,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 590,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 593,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 595,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 596,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 597,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 606,
+      "n_users": 3
+    },
+    {
+      "part": "train",
+      "records_per_user": 609,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 611,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 616,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 620,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 632,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 635,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 636,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 639,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 640,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 642,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 649,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 651,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 652,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 655,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 658,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 667,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 670,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 672,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 673,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 675,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 676,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 682,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 687,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 690,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 693,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 694,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 698,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 702,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 703,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 706,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 714,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 715,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 728,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 729,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 730,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 731,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 732,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 735,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 748,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 751,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 752,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 761,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 765,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 768,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 774,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 777,
+      "n_users": 2
+    },
+    {
+      "part": "train",
+      "records_per_user": 788,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 789,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 790,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 791,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 797,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 802,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 804,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 808,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 818,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 819,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 829,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 831,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 841,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 842,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 845,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 848,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 849,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 857,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 877,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 890,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 897,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 901,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 904,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 905,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 909,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 919,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 928,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 930,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 938,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 941,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 946,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 974,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 982,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 983,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 987,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1001,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1030,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1039,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1048,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1052,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1068,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1110,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1113,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1129,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1138,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1171,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1176,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1203,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1219,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1235,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1238,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1300,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1350,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1356,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1369,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1378,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1436,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1525,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1528,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1544,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1548,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1667,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1787,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1802,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1825,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1850,
+      "n_users": 1
+    },
+    {
+      "part": "train",
+      "records_per_user": 1897,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 3,
+      "n_users": 635
+    },
+    {
+      "part": "valid",
+      "records_per_user": 4,
+      "n_users": 707
+    },
+    {
+      "part": "valid",
+      "records_per_user": 5,
+      "n_users": 463
+    },
+    {
+      "part": "valid",
+      "records_per_user": 6,
+      "n_users": 427
+    },
+    {
+      "part": "valid",
+      "records_per_user": 7,
+      "n_users": 354
+    },
+    {
+      "part": "valid",
+      "records_per_user": 8,
+      "n_users": 276
+    },
+    {
+      "part": "valid",
+      "records_per_user": 9,
+      "n_users": 284
+    },
+    {
+      "part": "valid",
+      "records_per_user": 10,
+      "n_users": 249
+    },
+    {
+      "part": "valid",
+      "records_per_user": 11,
+      "n_users": 195
+    },
+    {
+      "part": "valid",
+      "records_per_user": 12,
+      "n_users": 194
+    },
+    {
+      "part": "valid",
+      "records_per_user": 13,
+      "n_users": 130
+    },
+    {
+      "part": "valid",
+      "records_per_user": 14,
+      "n_users": 146
+    },
+    {
+      "part": "valid",
+      "records_per_user": 15,
+      "n_users": 152
+    },
+    {
+      "part": "valid",
+      "records_per_user": 16,
+      "n_users": 140
+    },
+    {
+      "part": "valid",
+      "records_per_user": 17,
+      "n_users": 98
+    },
+    {
+      "part": "valid",
+      "records_per_user": 18,
+      "n_users": 125
+    },
+    {
+      "part": "valid",
+      "records_per_user": 19,
+      "n_users": 120
+    },
+    {
+      "part": "valid",
+      "records_per_user": 20,
+      "n_users": 98
+    },
+    {
+      "part": "valid",
+      "records_per_user": 21,
+      "n_users": 80
+    },
+    {
+      "part": "valid",
+      "records_per_user": 22,
+      "n_users": 75
+    },
+    {
+      "part": "valid",
+      "records_per_user": 23,
+      "n_users": 51
+    },
+    {
+      "part": "valid",
+      "records_per_user": 24,
+      "n_users": 64
+    },
+    {
+      "part": "valid",
+      "records_per_user": 25,
+      "n_users": 61
+    },
+    {
+      "part": "valid",
+      "records_per_user": 26,
+      "n_users": 49
+    },
+    {
+      "part": "valid",
+      "records_per_user": 27,
+      "n_users": 39
+    },
+    {
+      "part": "valid",
+      "records_per_user": 28,
+      "n_users": 63
+    },
+    {
+      "part": "valid",
+      "records_per_user": 29,
+      "n_users": 45
+    },
+    {
+      "part": "valid",
+      "records_per_user": 30,
+      "n_users": 61
+    },
+    {
+      "part": "valid",
+      "records_per_user": 31,
+      "n_users": 48
+    },
+    {
+      "part": "valid",
+      "records_per_user": 32,
+      "n_users": 50
+    },
+    {
+      "part": "valid",
+      "records_per_user": 33,
+      "n_users": 39
+    },
+    {
+      "part": "valid",
+      "records_per_user": 34,
+      "n_users": 45
+    },
+    {
+      "part": "valid",
+      "records_per_user": 35,
+      "n_users": 39
+    },
+    {
+      "part": "valid",
+      "records_per_user": 36,
+      "n_users": 42
+    },
+    {
+      "part": "valid",
+      "records_per_user": 37,
+      "n_users": 27
+    },
+    {
+      "part": "valid",
+      "records_per_user": 38,
+      "n_users": 24
+    },
+    {
+      "part": "valid",
+      "records_per_user": 39,
+      "n_users": 41
+    },
+    {
+      "part": "valid",
+      "records_per_user": 40,
+      "n_users": 32
+    },
+    {
+      "part": "valid",
+      "records_per_user": 41,
+      "n_users": 28
+    },
+    {
+      "part": "valid",
+      "records_per_user": 42,
+      "n_users": 26
+    },
+    {
+      "part": "valid",
+      "records_per_user": 43,
+      "n_users": 22
+    },
+    {
+      "part": "valid",
+      "records_per_user": 44,
+      "n_users": 31
+    },
+    {
+      "part": "valid",
+      "records_per_user": 45,
+      "n_users": 26
+    },
+    {
+      "part": "valid",
+      "records_per_user": 46,
+      "n_users": 28
+    },
+    {
+      "part": "valid",
+      "records_per_user": 47,
+      "n_users": 22
+    },
+    {
+      "part": "valid",
+      "records_per_user": 48,
+      "n_users": 20
+    },
+    {
+      "part": "valid",
+      "records_per_user": 49,
+      "n_users": 22
+    },
+    {
+      "part": "valid",
+      "records_per_user": 50,
+      "n_users": 30
+    },
+    {
+      "part": "valid",
+      "records_per_user": 51,
+      "n_users": 17
+    },
+    {
+      "part": "valid",
+      "records_per_user": 52,
+      "n_users": 16
+    },
+    {
+      "part": "valid",
+      "records_per_user": 53,
+      "n_users": 19
+    },
+    {
+      "part": "valid",
+      "records_per_user": 54,
+      "n_users": 16
+    },
+    {
+      "part": "valid",
+      "records_per_user": 55,
+      "n_users": 21
+    },
+    {
+      "part": "valid",
+      "records_per_user": 56,
+      "n_users": 9
+    },
+    {
+      "part": "valid",
+      "records_per_user": 57,
+      "n_users": 14
+    },
+    {
+      "part": "valid",
+      "records_per_user": 58,
+      "n_users": 20
+    },
+    {
+      "part": "valid",
+      "records_per_user": 59,
+      "n_users": 11
+    },
+    {
+      "part": "valid",
+      "records_per_user": 60,
+      "n_users": 20
+    },
+    {
+      "part": "valid",
+      "records_per_user": 61,
+      "n_users": 19
+    },
+    {
+      "part": "valid",
+      "records_per_user": 62,
+      "n_users": 8
+    },
+    {
+      "part": "valid",
+      "records_per_user": 63,
+      "n_users": 15
+    },
+    {
+      "part": "valid",
+      "records_per_user": 64,
+      "n_users": 16
+    },
+    {
+      "part": "valid",
+      "records_per_user": 65,
+      "n_users": 14
+    },
+    {
+      "part": "valid",
+      "records_per_user": 66,
+      "n_users": 10
+    },
+    {
+      "part": "valid",
+      "records_per_user": 67,
+      "n_users": 9
+    },
+    {
+      "part": "valid",
+      "records_per_user": 68,
+      "n_users": 5
+    },
+    {
+      "part": "valid",
+      "records_per_user": 69,
+      "n_users": 18
+    },
+    {
+      "part": "valid",
+      "records_per_user": 70,
+      "n_users": 14
+    },
+    {
+      "part": "valid",
+      "records_per_user": 71,
+      "n_users": 13
+    },
+    {
+      "part": "valid",
+      "records_per_user": 72,
+      "n_users": 8
+    },
+    {
+      "part": "valid",
+      "records_per_user": 73,
+      "n_users": 10
+    },
+    {
+      "part": "valid",
+      "records_per_user": 74,
+      "n_users": 7
+    },
+    {
+      "part": "valid",
+      "records_per_user": 75,
+      "n_users": 15
+    },
+    {
+      "part": "valid",
+      "records_per_user": 76,
+      "n_users": 10
+    },
+    {
+      "part": "valid",
+      "records_per_user": 77,
+      "n_users": 10
+    },
+    {
+      "part": "valid",
+      "records_per_user": 78,
+      "n_users": 10
+    },
+    {
+      "part": "valid",
+      "records_per_user": 79,
+      "n_users": 9
+    },
+    {
+      "part": "valid",
+      "records_per_user": 80,
+      "n_users": 5
+    },
+    {
+      "part": "valid",
+      "records_per_user": 81,
+      "n_users": 5
+    },
+    {
+      "part": "valid",
+      "records_per_user": 82,
+      "n_users": 7
+    },
+    {
+      "part": "valid",
+      "records_per_user": 83,
+      "n_users": 6
+    },
+    {
+      "part": "valid",
+      "records_per_user": 84,
+      "n_users": 12
+    },
+    {
+      "part": "valid",
+      "records_per_user": 85,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 86,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 87,
+      "n_users": 10
+    },
+    {
+      "part": "valid",
+      "records_per_user": 88,
+      "n_users": 9
+    },
+    {
+      "part": "valid",
+      "records_per_user": 89,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 90,
+      "n_users": 9
+    },
+    {
+      "part": "valid",
+      "records_per_user": 91,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 92,
+      "n_users": 6
+    },
+    {
+      "part": "valid",
+      "records_per_user": 93,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 94,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 95,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 96,
+      "n_users": 8
+    },
+    {
+      "part": "valid",
+      "records_per_user": 97,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 98,
+      "n_users": 6
+    },
+    {
+      "part": "valid",
+      "records_per_user": 99,
+      "n_users": 8
+    },
+    {
+      "part": "valid",
+      "records_per_user": 100,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 101,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 102,
+      "n_users": 5
+    },
+    {
+      "part": "valid",
+      "records_per_user": 103,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 104,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 105,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 106,
+      "n_users": 8
+    },
+    {
+      "part": "valid",
+      "records_per_user": 107,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 108,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 109,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 110,
+      "n_users": 5
+    },
+    {
+      "part": "valid",
+      "records_per_user": 111,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 113,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 114,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 115,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 116,
+      "n_users": 8
+    },
+    {
+      "part": "valid",
+      "records_per_user": 117,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 118,
+      "n_users": 7
+    },
+    {
+      "part": "valid",
+      "records_per_user": 119,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 120,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 121,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 122,
+      "n_users": 6
+    },
+    {
+      "part": "valid",
+      "records_per_user": 123,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 124,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 126,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 127,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 128,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 130,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 131,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 132,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 133,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 135,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 136,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 137,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 138,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 139,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 140,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 141,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 143,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 144,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 145,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 146,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 147,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 148,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 149,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 150,
+      "n_users": 3
+    },
+    {
+      "part": "valid",
+      "records_per_user": 151,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 153,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 156,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 157,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 160,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 161,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 163,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 164,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 165,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 166,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 167,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 169,
+      "n_users": 4
+    },
+    {
+      "part": "valid",
+      "records_per_user": 171,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 172,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 173,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 175,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 178,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 180,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 181,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 182,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 184,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 188,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 191,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 192,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 193,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 194,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 196,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 197,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 199,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 200,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 201,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 202,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 203,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 209,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 211,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 212,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 215,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 221,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 223,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 225,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 229,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 238,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 242,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 244,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 251,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 252,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 258,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 261,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 265,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 279,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 289,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 291,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 294,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 295,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 308,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 327,
+      "n_users": 2
+    },
+    {
+      "part": "valid",
+      "records_per_user": 331,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 332,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 357,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 383,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 386,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 391,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 397,
+      "n_users": 1
+    },
+    {
+      "part": "valid",
+      "records_per_user": 407,
+      "n_users": 1
+    }
+  ],
+  "cold_start": {
+    "users_total": 6743,
+    "users_in_train": 6743,
+    "users_with_valid": 6743,
+    "users_with_test": 6743,
+    "users_without_valid": 0,
+    "users_without_test": 0,
+    "users_cold_start_in_valid": 0,
+    "users_cold_start_in_test": 0,
+    "share_users_cold_start_valid": 0.0,
+    "share_users_cold_start_test": 0.0,
+    "items_total": 13950,
+    "items_in_train": 11779,
+    "items_in_valid": 10060,
+    "items_in_test": 10774,
+    "items_cold_start_in_valid": 1032,
+    "items_cold_start_in_test": 1475,
+    "share_items_cold_start_valid": 0.1025844930417495,
+    "share_items_cold_start_test": 0.1369036569519213
+  }
+}

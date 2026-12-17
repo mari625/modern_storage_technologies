@@ -1,0 +1,25 @@
+services:
+  hw07:
+    build: .
+    image: hw07-als:latest
+    container_name: hw07
+    working_dir: /app
+    environment:
+      SPARK_DRIVER_MEMORY: "3g"
+      PYSPARK_SUBMIT_ARGS: "--driver-memory 3g pyspark-shell"
+      SPARK_MASTER: "local[2]"
+      SPARK_SHUFFLE_PARTITIONS: "32"
+      SPARK_LOCAL_IP: "127.0.0.1"
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+      - ./work:/app/work
+      - ./configs:/app/configs
+      - ./src:/app/src
+      - ./tests:/app/tests
+    mem_limit: 6g
+    memswap_limit: 8g
+    cpus: 4
+    stdin_open: true
+    tty: true
+    command: bash

@@ -1,0 +1,11 @@
+{
+  "first": "results/smoke/top10_first.parquet",
+  "second": "results/smoke/top10.parquet",
+  "schema_equal": true,
+  "n_rows_first": 45421,
+  "n_rows_second": 45421,
+  "only_in_first": 0,
+  "only_in_second": 0,
+  "total_diff": 0,
+  "identical": true
+}

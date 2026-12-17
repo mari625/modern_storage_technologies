@@ -1,0 +1,16 @@
+seed: 42
+implicit_prefs: false
+nonnegative: true
+cold_start_strategy: drop
+
+candidates_per_user: 30
+top_k: 10
+
+grid:
+  rank: [32, 64, 128]
+  regParam: [0.05, 0.1]
+  maxIter: [10, 20]
+
+maxiter_refine_top_n: 6
+
+valid_min_rating: 4.0

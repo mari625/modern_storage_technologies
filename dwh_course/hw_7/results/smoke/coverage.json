@@ -1,0 +1,10 @@
+{
+  "user_coverage": 0.9899154678926294,
+  "list_coverage": 0.11137475900934302,
+  "catalog_coverage": 0.14989247311827958,
+  "n_users_with_list": 6675,
+  "n_full_lists": 751,
+  "n_test_users": 6743,
+  "n_catalog": 13950,
+  "n_top10_unique_items": 2091
+}
